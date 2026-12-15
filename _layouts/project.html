@@ -20,12 +20,18 @@ nav: projects
 {%- endif %}
 
 {%- if page.gallery %}
-<div class="gallery{% if page.gallery.size == 2 %} two{% elsif page.gallery.size == 1 %} one{% endif %}">
+<div class="gallery{% if page.gallery.size == 3 %} swap{% elsif page.gallery.size == 2 %} two{% elsif page.gallery.size == 1 %} one{% endif %}">
   {%- for g in page.gallery %}
   {% include figure.html k=g.k alt=g.alt %}
   {%- endfor %}
 </div>
 {%- if page.gallery_caption %}<p class="gallery-caption reveal">{{ page.gallery_caption }}</p>{% endif %}
+{%- endif %}
+
+{%- if page.stats %}
+<div class="content stats-wrap"><div class="stats reveal">
+  {%- for st in page.stats %}<div><b>{{ st.big }}</b><span>{{ st.small }}</span></div>{% endfor %}
+</div></div>
 {%- endif %}
 
 <article class="content">
@@ -37,7 +43,7 @@ nav: projects
   <div class="grid">
     {%- assign n = 0 -%}
     {%- for p in site.data.projects.projects -%}
-      {%- if p.url != page.permalink and n < 3 and p.draft != true -%}
+      {%- if p.url != page.permalink and n < 3 and p.draft != true and p.hidden != true -%}
         {% include tile.html p=p i=forloop.index %}
         {%- assign n = n | plus: 1 -%}
       {%- endif -%}

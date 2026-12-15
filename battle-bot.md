@@ -7,6 +7,14 @@ gallery:
   - k: battlebot-1
     alt: The reversible battle bot with its spinning aluminum blade.
 gallery_caption: This battle bot is reversible (anti-flipping) and uses a separate 6S 1300 mAh flight battery just for the weapon.
+lede: "A reversible spinning-blade battle bot whose weapon runs on drone hardware: a 7-inch-prop brushless motor, its own ESC, flight controller and 6S battery."
+stats:
+  - big: 6S 1300 mAh
+    small: a separate flight battery just for the weapon
+  - big: Drone hardware
+    small: brushless motor, ESC, flight controller and radio for the weapon
+  - big: Reversible
+    small: drives upside down too, so it can't be flipped out of the fight
 ---
 
 ## Overview

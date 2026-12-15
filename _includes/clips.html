@@ -1,0 +1,18 @@
+{%- comment -%}
+  Several clips of one YouTube video, with buttons to switch between them.
+  Usage: {% include clips.html youtube="VIDEO_ID" times="2:12,4:09,3:15" vertical=true caption="..." %}
+{%- endcomment -%}
+{%- assign times = include.times | split: "," -%}
+<figure class="fig video clips reveal{% if include.class %} {{ include.class }}{% endif %}">
+  {%- for t in times -%}
+  {%- assign mm = t | split: ":" -%}
+  {%- assign secs = mm[0] | times: 60 | plus: mm[1] -%}
+  <div class="frame{% if include.vertical %} vertical{% endif %}{% if forloop.first %} on{% endif %}">
+    <iframe {% if forloop.first %}src{% else %}data-src{% endif %}="https://www.youtube-nocookie.com/embed/{{ include.youtube }}?rel=0&amp;start={{ secs }}" title="{{ include.title | default: 'Flight clip' }} at {{ t }}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
+  </div>
+  {%- endfor %}
+  <div class="clip-nav" role="group" aria-label="Clips">
+    {%- for t in times %}<button type="button"{% if forloop.first %} class="on" aria-pressed="true"{% else %} aria-pressed="false"{% endif %}>{{ t }}</button>{% endfor %}
+  </div>
+  {%- if include.caption %}<figcaption>{{ include.caption }}</figcaption>{% endif %}
+</figure>

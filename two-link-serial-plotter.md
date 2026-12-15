@@ -6,6 +6,14 @@ subtitle: Completed for ME 031 Electromechanical Systems and Robotics, this proj
 gallery:
   - k: plotter-1
     alt: The two link serial plotter, a laser-cut acrylic linkage holding a pen, clamped to a work surface.
+lede: "Two encoder-feedback motors, inverse kinematics and a PD controller, built to steer a pen along a planned drawing."
+stats:
+  - big: PD control
+    small: closed-loop position control of two motors from encoder feedback
+  - big: Inverse kinematics
+    small: motor angles computed from each target pen position
+  - big: Laser-cut acrylic
+    small: a light, rigid linkage clamped to the work surface
 ---
 
 ## Overview

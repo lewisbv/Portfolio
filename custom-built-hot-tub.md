@@ -11,6 +11,14 @@ gallery:
   - k: hottub-3
     alt: The finished hot tub, two IBC tanks clad in scrap wood.
 gallery_caption: After weeks of planning and ~60 hours of construction, the hot tub was ready and functional for its grand reveal shown in the images above.
+lede: "A six-person hot tub built from two IBC tanks and nine pallets, with a propane heater, a 12 V pump and manifolds to move water between the tubs."
+stats:
+  - big: 6 people
+    small: seated comfortably, with extra seating around the outer walls
+  - big: ~60 hours
+    small: of construction after weeks of planning
+  - big: 2 IBCs, 9 pallets
+    small: plus scrap wood cladding and LED lighting
 ---
 
 ## How we made it

@@ -1,3 +1,4 @@
+{%- unless include.p.hidden -%}
 {%- assign p = include.p -%}
 <a class="tile reveal{% if p.draft %} todo-only{% endif %}" href="{{ p.url | prepend: page.rel }}" data-order="{{ include.i }}" data-date="{{ p.date }}" data-type="{{ p.type }}" data-skills="{{ p.skills | join: '|' }}">
   <div class="ph">
@@ -11,3 +12,4 @@
   </div>
   <div class="label"><b>{{ p.title }}</b>{% if p.when != "" %}<small>{{ p.when }}</small>{% endif %}</div>
 </a>
+{%- endunless -%}

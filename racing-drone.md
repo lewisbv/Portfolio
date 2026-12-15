@@ -1,6 +1,7 @@
 ---
 layout: project
 title: Racing Drone
+sitemap: false
 permalink: /racing-drone
 subtitle: "[One line: the racing quad you built and the custom radio telemetry and VTX control you wrote for it.]"
 gallery:

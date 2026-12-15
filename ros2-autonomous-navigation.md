@@ -3,6 +3,14 @@ layout: project
 title: ROS2 Autonomous Navigation
 permalink: /ros2-autonomous-navigation
 subtitle: Completed for AE7785 Intro to Robotics Research, I implemented various custom navigation and computer vision algorithms on a TurtleBot3
+lede: "Custom navigation, path planning and computer vision on a TurtleBot3 in ROS 2 and Python, ending in a maze solved by reading signs on the walls."
+stats:
+  - big: 90%+
+    small: maze-solving consistency with a KNN sign classifier and the nav stack
+  - big: 95%+
+    small: waypoint unit tests passed with my own controllers and state estimators
+  - big: ROS 2 + OpenCV
+    small: colour-based object tracking and following in a ROS 2 node
 ---
 
 ## Final Lab

@@ -11,6 +11,14 @@ gallery:
   - k: hover-final
     alt: The final, lighter hovercraft design.
 gallery_caption: The first design iteration with its controller and live video receiver, and the final design, with a lighter build and shorter print time.
+lede: "A micro hovercraft built around a spare Tiny Whoop drone, flown with FPV goggles, without destroying the donor drone."
+stats:
+  - big: 2-part print
+    small: a hull that redirects the drone's airflow for lift and thrust
+  - big: No donor destroyed
+    small: unlike a standard Tiny Whoover, the drone comes out intact
+  - big: FPV piloted
+    small: flown through goggles from the drone's own camera
 ---
 
 ## Overview

@@ -53,7 +53,7 @@ syringe-2: /assets/img/syringe/syringe-2.jpg
 personal-1: /assets/img/personal/personal-1.jpg
 personal-2: /assets/img/personal/personal-2.png
 personal-3: /assets/img/personal/personal-3.png
-pegs-8-action: "G:APXyLQeFDAYcjLMibnmt-ckAoowoVTFe6ttoBWXtlZVYpxF0tuVB4CgoL3Lw6ifwx3iV0r22Qd4Q5KaPsg0lmbyWs342Ir_SvmnzQ66sQWCsLEKMCCFrQKhR9c-5R-Cke3E2wKFz49JqI1AD5FyjkL-6pwUPKHEnDucHg8sCLgXarXRyw2_qQQMatJQm-Eujc3hHf9LXDyXp7Vvh7zFvX2Ik3912Wt9FI0pzisvf84KmA5c"
+pegs-8-action: /assets/img/personal/pegs-8-action.gif
 pegs-4: /assets/img/personal/pegs-4.png
 pegs-6: /assets/img/personal/pegs-6.png
 pegs-8-ui: /assets/img/personal/pegs-8-ui.png
@@ -74,7 +74,7 @@ block-electronics: /assets/img/starting-block/block-electronics.jpg
 # Two link plotter
 plotter-1: /assets/img/plotter/plotter-1.png
 plotter-data: /assets/img/plotter/plotter-data.png
-plotter-viz: "G:APXyLQfeU1rfq4tCQorGeQ_LgXhWm5hv34xbgi-pamWwRW4f3YlKv8m9qZCHisgARWJHSws5BZlrX2-mMaRC5uoHvG7mCuBCKlHr7cBiddtQmUVG1dg29ix54XfTrePfeSrtH_oQ-UglF-h8TLGnrTrLNISE7n0hs1rQlPuW4tfYCBuV3pl4RqK5gdkCqj8IOXAckQiEHgFNb0FCJSkDYvZOt31LeDprhlK1sEZmd5pBH2M"
+plotter-viz: /assets/img/plotter/plotter-viz.png
 
 # Arduino game
 arduino-1: /assets/img/arduino/arduino-1.jpg
