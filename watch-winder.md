@@ -1,6 +1,7 @@
 ---
 layout: project
 title: Watch Winder
+sitemap: false
 permalink: /watch-winder
 subtitle: "[One line: what the winder does and what makes yours different, e.g. a 3D printed automatic watch winder with programmable turns per day.]"
 dates: In progress

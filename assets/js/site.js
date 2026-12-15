@@ -84,6 +84,79 @@
     });
   }
 
+  /* photo rows of three: click a small one and it takes the big slot */
+  document.querySelectorAll('.gallery').forEach(function (g) {
+    var items = Array.prototype.filter.call(g.children, function (c) { return c.matches('figure, .video, .fig'); });
+    if (items.length !== 3) return;
+    g.classList.add('swap');
+    var setBig = function (i) {
+      items.forEach(function (it, j) {
+        it.classList.toggle('big', j === i);
+        g.style.setProperty('--g' + (j + 1), j === i ? '2fr' : '1fr');
+      });
+    };
+    setBig(2);
+    items.forEach(function (it, i) {
+      it.addEventListener('click', function (ev) {
+        if (it.classList.contains('big')) return; /* big photo: lightbox handles it */
+        ev.preventDefault(); ev.stopPropagation(); setBig(i);
+      }, true);
+    });
+  });
+
+  /* click any photo to enlarge */
+  var pics = Array.prototype.slice.call(document.querySelectorAll('.content .fig img, .gallery .fig img, .hero-photo img, .about .photo img'));
+  if (pics.length) {
+    var lb = document.createElement('div');
+    lb.className = 'lightbox'; lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-modal', 'true'); lb.setAttribute('aria-label', 'Enlarged photo');
+    lb.innerHTML = '<img alt=""><p></p><button class="lb-close" aria-label="Close">&times;</button><button class="lb-prev" aria-label="Previous photo">&#8249;</button><button class="lb-next" aria-label="Next photo">&#8250;</button>';
+    document.body.appendChild(lb);
+    var lbImg = lb.querySelector('img'), lbCap = lb.querySelector('p'), cur = 0, lastFocus = null;
+    var show = function (i) {
+      cur = (i + pics.length) % pics.length;
+      var im = pics[cur], cap = im.closest('figure') && im.closest('figure').querySelector('figcaption');
+      lbImg.src = im.currentSrc || im.src; lbImg.alt = im.alt;
+      lbCap.textContent = cap ? cap.textContent : (im.alt || '');
+    };
+    var open = function (i) { lastFocus = document.activeElement; show(i); lb.classList.add('open'); lb.querySelector('.lb-close').focus(); };
+    var close = function () { lb.classList.remove('open'); if (lastFocus) lastFocus.focus(); };
+    pics.forEach(function (im, i) {
+      im.addEventListener('click', function () {
+        var row = im.closest('.gallery.swap > *');
+        if (row && !row.classList.contains('big')) return;
+        open(i);
+      });
+    });
+    lb.addEventListener('click', function (e) { if (e.target === lb || e.target === lbImg) close(); });
+    lb.querySelector('.lb-close').addEventListener('click', close);
+    lb.querySelector('.lb-prev').addEventListener('click', function () { show(cur - 1); });
+    lb.querySelector('.lb-next').addEventListener('click', function () { show(cur + 1); });
+    var multi = pics.length > 1;
+    lb.querySelector('.lb-prev').hidden = lb.querySelector('.lb-next').hidden = !multi;
+    document.addEventListener('keydown', function (e) {
+      if (!lb.classList.contains('open')) return;
+      if (e.key === 'Escape') close();
+      else if (e.key === 'ArrowLeft' && multi) show(cur - 1);
+      else if (e.key === 'ArrowRight' && multi) show(cur + 1);
+    });
+  }
+
+  /* video clip carousels: buttons switch between clips of one video */
+  document.querySelectorAll('.clips').forEach(function (c) {
+    var frames = c.querySelectorAll('.frame'), btns = c.querySelectorAll('.clip-nav button');
+    btns.forEach(function (b, i) {
+      b.addEventListener('click', function () {
+        frames.forEach(function (f, j) {
+          var on = j === i; f.classList.toggle('on', on);
+          var ifr = f.querySelector('iframe');
+          if (on && !ifr.src) ifr.src = ifr.getAttribute('data-src');
+          if (!on && ifr.src) { ifr.setAttribute('data-src', ifr.src); ifr.removeAttribute('src'); }
+        });
+        btns.forEach(function (x, j) { x.classList.toggle('on', j === i); x.setAttribute('aria-pressed', j === i); });
+      });
+    });
+  });
+
   /* project grid: sort + filter */
   var grid = document.getElementById('project-grid');
   if (!grid) return;

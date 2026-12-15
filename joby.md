@@ -1,6 +1,7 @@
 ---
 layout: project
 title: Joby Battery Module Manufacturing
+sitemap: false
 permalink: /joby
 subtitle: Battery Module Manufacturing Engineering Intern, Joby Aviation
 subtitle_ch: Battery Module Manufacturing Engineering Intern, Joby Aviation (eVTOL air taxi)

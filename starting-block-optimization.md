@@ -10,6 +10,13 @@ gallery:
     alt: The adjustable starting block test setup.
   - k: block-3
     alt: Test data from the starting block experiment.
+stats:
+  - big: 45°
+    small: the starting block angle that gave the highest acceleration
+  - big: 10 m trials
+    small: torso angle and acceleration streamed live over WiFi to LabVIEW
+  - big: 8 engineers
+    small: ME 070 Instruments and Experiments at Tufts University
 ---
 
 <div class="prose-center center reveal" markdown="1">

@@ -3,6 +3,14 @@ layout: project
 title: Automatic Syringe Capping Machine
 permalink: /automatic-syringe-capping-machine
 subtitle: "Senior Design Project: Automated syringe capping process that eases operator fatigue and ensures a tight fit for each cap"
+lede: "A desktop machine that caps individually filled syringes at a consistent torque, built to take over a job done by hand 1,000+ times a day."
+stats:
+  - big: 1,000+
+    small: syringes a day capped by hand, the job this machine automates
+  - big: Electronics lead
+    small: wired every electromechanical system to the Raspberry Pi
+  - big: 4-person team
+    small: ME 74 Senior Design at Tufts University
 ---
 
 <div class="gallery">

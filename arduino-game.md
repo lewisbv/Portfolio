@@ -2,7 +2,7 @@
 layout: project
 title: Arduino Game
 permalink: /arduino-game
-subtitle: Completed for ME 030 Electronics and Controls I, this project demonstrates custom PCBs, motor controller code, and hardware design packaged in a fun desktop game
+subtitle: "ME 030 Electronics and Controls I: a desktop game built around a custom stepper motor driver, custom PCBs and laser-cut hardware"
 gallery:
   - k: arduino-1
     alt: The finished desktop game with a laser-cut acrylic body and a rotating needle over a ring of shapes.
@@ -11,7 +11,19 @@ gallery:
   - k: arduino-pcbs
     alt: Three custom soldered PCBs connected to an Arduino and a stepper motor.
 gallery_caption: The 3 custom PCBs I designed and soldered, connected to the Arduino and stepper motor.
+lede: "A desktop twist on the Simon game, driven by a stepper motor running on my own motor driver code, written from scratch instead of using a library, on custom H-bridge PCBs."
+stats:
+  - big: Custom driver
+    small: stepper motor driver code written from scratch, no libraries
+  - big: 3 PCBs
+    small: designed and soldered by hand, including two H-bridges
+  - big: Hall sensor
+    small: magnet-based position calibration for the rotating needle
 ---
+
+## Custom Stepper Motor Driver
+
+The highlight of this project is the stepper motor driver. The H-bridges were completed as a standalone project earlier in the class, so I could build on them from the start. Because the mechanics were simple, I challenged myself to write my own motor driver code instead of using an existing library. It took many hours of research and testing before the stepper ran reliably, and it gave me a deep understanding of how stepper motors work and how to drive them well. The driver code and PCB files are linked at the bottom of this page.
 
 ## Overview
 
@@ -21,7 +33,6 @@ This project was completed for my ME30: Intro to Robotics class in order to expl
 
 The construction of this game is comprised of laser-cut acrylic plates for the body, an Arduino Uno, a hall sensor and magnet (for position calibration), two H-bridges, a stepper motor, and various electrical components to facilitate user input and control.
 
-The most challenging aspect of this project was the development of the stepper motor driver hardware and code. The H-bridges were completed as a standalone project in this class, so I was able to directly implement them from the start. Due to the mechanical simplicity, I decided to challenge myself by coding my own motor driver instead of using existing libraries. This involved many hours of research and testing before I was able to successfully drive the stepper motor. Thanks to this work, I gained a deep understanding of how stepper motors function and how they can be most optimally used.
 </div>
 <div markdown="1">
 {% include video.html youtube="vx7cZo2rFf8" caption="This 30 second video features how the game is played in single player mode." %}

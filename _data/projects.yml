@@ -9,6 +9,7 @@
 #   date     used for Newest / Oldest sorting (YYYY-MM or YYYY-MM-DD; a guess is fine)
 #            Dates marked 'guess' keep the old site's order but the month is approximate.
 #   draft    true hides the tile from visitors until the page is filled in
+#   hidden   true removes the tile everywhere, even in dev mode
 #            (it still shows when placeholders are highlighted in the dev panel)
 #
 # The order of this list is the "Featured" order, which is the default view.
@@ -50,6 +51,7 @@ projects:
     type: Work
     when: 2026
     date: 2026-05
+    hidden: true   # dropped from the portfolio for now (page still exists at /joby)
     skills: [Manufacturing, Testing & Data, Electronics, Software]
 
   - title: ROS2 Autonomous Navigation
@@ -109,6 +111,14 @@ projects:
     when: ""
     date: 2022-06
     skills: [Fabrication, Testing & Data]
+
+  - title: FPV Field Backpack
+    url: /fpv-field-backpack
+    tile: fpv-backpack-all
+    type: Personal
+    when: ""
+    date: 2021-06   # guess
+    skills: [3D Printing, CAD, Drones & Flight]
 
   - title: Quad Lock Bike Mount
     url: /quad-lock-bike-mount
