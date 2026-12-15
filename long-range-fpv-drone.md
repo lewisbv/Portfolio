@@ -10,7 +10,7 @@ description: A 247 g long-range FPV quad designed and built for 4K aerial video.
 og_image: fpv-gopro
 ---
 
-{% include clips.html videos="BperCX1EAvc|Half Moon Bay|/assets/img/video/half-moon-bay.jpg;8c9w97QRQFo|Telluride|/assets/img/video/telluride.jpg;t7BkoBc8nF8|Moab|/assets/img/video/moab.jpg" caption="Flights with this quad. Switch videos with the buttons." %}
+{% include clips.html videos="BperCX1EAvc|Half Moon Bay;8c9w97QRQFo|Telluride;t7BkoBc8nF8|Moab" caption="Flights with this quad. Switch videos with the buttons." %}
 
 ## Specs
 
