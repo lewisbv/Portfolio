@@ -112,11 +112,13 @@ select.pill{font:inherit;font-size:.92rem;border:1px solid var(--line);border-ra
 .tile .ph{position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:1/1;background:var(--grey);box-shadow:var(--shadow);transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
 .tile img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
 .tile .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,30,45,.55),transparent 55%);opacity:0;transition:opacity .4s var(--ease)}
-.tile .tags{position:absolute;left:12px;right:12px;bottom:10px;display:flex;flex-wrap:wrap;gap:6px;z-index:1;opacity:0;transform:translateY(8px);transition:opacity .35s var(--ease),transform .35s var(--ease)}
+/* tags slide up instead of fading: an opacity fade switches off the frosted backdrop-filter until it ends */
+.tile .tags{position:absolute;left:12px;right:12px;bottom:10px;display:flex;flex-wrap:wrap;gap:6px;z-index:1;transform:translateY(calc(100% + 14px));transition:transform .4s var(--ease)}
 .tile .tags span{font-size:.75rem;color:#fff;background:rgba(255,255,255,.2);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-radius:999px;padding:2px 9px}
 .tile:hover .ph,.tile:focus-visible .ph{transform:translateY(-5px);box-shadow:var(--shadow-lift)}
 .tile:hover img,.tile:focus-visible img{transform:scale(1.05)}
-.tile:hover .ph::after,.tile:focus-visible .ph::after,.tile:hover .tags,.tile:focus-visible .tags{opacity:1;transform:none}
+.tile:hover .ph::after,.tile:focus-visible .ph::after{opacity:1}
+.tile:hover .tags,.tile:focus-visible .tags{transform:none}
 .tile .label{display:flex;justify-content:space-between;gap:10px;align-items:baseline;margin-top:12px;font-size:1rem;line-height:1.45}
 .tile .label b{font-weight:400}
 .tile:hover .label b{color:var(--blue)}
