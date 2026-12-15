@@ -3,9 +3,9 @@
 # ---------------------------------------------------------------
 title: Lewis Busch-Vogel
 description: Mechanical engineer, roboticist, drone builder and FPV pilot. Portfolio of drone, robotics and mechanical design projects.
-# url and baseurl are filled in by GitHub Pages, so the site works both at
-# lewisbv.github.io/portfolio (preview) and at lewisbuschvogel.com once the
-# custom domain is set.
+# Internal links and assets use page-relative paths (page.rel = "."), so the
+# same build works at lewisbuschvogel.com and at lewisbv.github.io/Portfolio,
+# whichever address GitHub Pages built it for.
 
 # Who the site is written for right now.
 #   ch = Swiss employers (metric units first, relocation line, Swiss CV, languages)
@@ -43,3 +43,9 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - vendor
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      rel: "."
