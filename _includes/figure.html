@@ -2,7 +2,8 @@
   Usage: {% include figure.html k="image-name" alt="what the image shows" caption="optional caption" %}
   k is a name from _data/images.yml (or a path like /assets/img/x.jpg).
 {%- endcomment -%}
-{%- assign v = site.data.images[include.k] | default: include.k -%}
+{%- assign v = site.data.images[include.k] -%}
+{%- if v == nil and include.k contains "/" -%}{%- assign v = include.k -%}{%- endif -%}
 {%- if v and v != "" -%}
 <figure class="fig reveal{% if include.class %} {{ include.class }}{% endif %}">
   <img src="{% include src.html k=include.k %}" alt="{{ include.alt | escape }}" loading="lazy">
