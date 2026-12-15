@@ -1,0 +1,45 @@
+# ---------------------------------------------------------------
+#  Site settings for lewisbuschvogel.com (GitHub Pages + Jekyll)
+# ---------------------------------------------------------------
+title: Lewis Busch-Vogel
+description: Mechanical engineer, roboticist, drone builder and FPV pilot. Portfolio of drone, robotics and mechanical design projects.
+# url and baseurl are filled in by GitHub Pages, so the site works both at
+# lewisbv.github.io/portfolio (preview) and at lewisbuschvogel.com once the
+# custom domain is set.
+
+# Who the site is written for right now.
+#   ch = Swiss employers (metric units first, relocation line, Swiss CV, languages)
+#   us = American employers (imperial units, US resume)
+# Change this one word and push to switch the whole site.
+audience: ch
+
+# Swiss-version facts (only shown when audience is ch)
+relocation_city: Zurich
+available_from: "[month] 2027"
+languages: "English (native), Spanish (A2), French (A1)"
+
+# true highlights [bracketed placeholders] in yellow and shows empty photo
+# slots, so they are easy to find. Set to false before sharing the site.
+show_todos: true
+
+# Contact links (footer and About page)
+email: lewbv12@gmail.com
+linkedin: https://www.linkedin.com/in/lewisbuschvogel/
+youtube: https://www.youtube.com/@lewiebiv
+github: https://github.com/lewisbv
+
+plugins:
+  - jekyll-redirect-from
+  - jekyll-sitemap
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+permalink: pretty
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

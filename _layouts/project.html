@@ -1,0 +1,46 @@
+---
+layout: default
+nav: projects
+---
+<section class="band page-hero">
+  <div class="wrap">
+    <h1>{{ page.title }}</h1>
+    {%- assign sub = page.subtitle -%}
+    {%- if site.audience == "ch" and page.subtitle_ch %}{% assign sub = page.subtitle_ch %}{% endif -%}
+    {%- if site.audience == "us" and page.subtitle_us %}{% assign sub = page.subtitle_us %}{% endif -%}
+    {%- if sub %}<p class="sub">{{ sub }}</p>{% endif %}
+    {%- if page.dates %}<p class="sub2">{{ page.dates }}</p>{% endif %}
+    {%- assign me = site.data.projects.projects | where: "url", page.permalink | first -%}
+    {%- if me %}<div class="chips"><span>{{ me.type }}</span>{% for s in me.skills %}<span>{{ s }}</span>{% endfor %}</div>{% endif %}
+  </div>
+</section>
+
+{%- if page.lede %}
+<p class="lede reveal">{{ page.lede }}</p>
+{%- endif %}
+
+{%- if page.gallery %}
+<div class="gallery{% if page.gallery.size == 2 %} two{% elsif page.gallery.size == 1 %} one{% endif %}">
+  {%- for g in page.gallery %}
+  {% include figure.html k=g.k alt=g.alt %}
+  {%- endfor %}
+</div>
+{%- if page.gallery_caption %}<p class="gallery-caption reveal">{{ page.gallery_caption }}</p>{% endif %}
+{%- endif %}
+
+<article class="content">
+{{ content }}
+</article>
+
+<section class="others">
+  <h2 class="reveal">Other Projects</h2>
+  <div class="grid">
+    {%- assign n = 0 -%}
+    {%- for p in site.data.projects.projects -%}
+      {%- if p.url != page.permalink and n < 3 -%}
+        {% include tile.html p=p i=forloop.index %}
+        {%- assign n = n | plus: 1 -%}
+      {%- endif -%}
+    {%- endfor %}
+  </div>
+</section>

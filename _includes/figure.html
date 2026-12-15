@@ -1,0 +1,16 @@
+{%- comment -%}
+  Usage: {% include figure.html k="image-name" alt="what the image shows" caption="optional caption" %}
+  k is a name from _data/images.yml (or a path like /assets/img/x.jpg).
+{%- endcomment -%}
+{%- assign v = site.data.images[include.k] | default: include.k -%}
+{%- if v and v != "" -%}
+<figure class="fig reveal{% if include.class %} {{ include.class }}{% endif %}">
+  <img src="{% include src.html k=include.k %}" alt="{{ include.alt | escape }}" loading="lazy">
+  {%- if include.caption %}<figcaption>{{ include.caption | markdownify | remove: '<p>' | remove: '</p>' | strip }}</figcaption>{% endif %}
+</figure>
+{%- elsif site.show_todos -%}
+<figure class="fig fig-missing reveal{% if include.class %} {{ include.class }}{% endif %}">
+  <div class="missing">Photo slot: {{ include.todo | default: include.k }}</div>
+  {%- if include.caption %}<figcaption>{{ include.caption | markdownify | remove: '<p>' | remove: '</p>' | strip }}</figcaption>{% endif %}
+</figure>
+{%- endif -%}

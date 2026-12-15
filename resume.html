@@ -1,0 +1,24 @@
+---
+layout: default
+title: Resume
+nav: resume
+permalink: /resume
+---
+{%- if site.audience == "ch" -%}
+  {%- assign pdf = '/assets/docs/Lewis-Busch-Vogel-CV-CH.pdf' | relative_url -%}
+  {%- assign label = 'CV' -%}
+{%- else -%}
+  {%- assign pdf = '/assets/docs/Lewis-Busch-Vogel-Resume.pdf' | relative_url -%}
+  {%- assign label = 'Resume' -%}
+{%- endif -%}
+<section class="band page-hero">
+  <div class="wrap">
+    <h1>{{ label }}</h1>
+    <p class="sub">M.S. Robotics, Georgia Tech · Mechanical engineer, drone builder and FPV pilot</p>
+    <p style="margin-top:18px"><a class="btn" style="background:#fff;color:var(--blue)" href="{{ pdf }}" download>Download {{ label }} (PDF)</a></p>
+  </div>
+</section>
+<section class="content">
+  <div class="embed reveal"><iframe src="{{ pdf }}#view=FitH" title="{{ label }} PDF" style="height:1100px"></iframe></div>
+  <p class="center" style="text-align:center;margin-top:16px"><a href="{{ pdf }}">Open the PDF in a new tab</a></p>
+</section>
