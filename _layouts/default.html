@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{{ '/assets/css/site.css' | prepend: page.rel }}">
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | prepend: page.rel }}?v={{ site.time | date: '%s' }}">
 <script>try{var q=new URLSearchParams(location.search);if(q.has('dev'))localStorage.setItem('lbv-dev',q.get('dev')==='0'?'':'1');if(localStorage.getItem('lbv-dev')){var d=document.documentElement;d.classList.add('dev');var a=localStorage.getItem('lbv-aud');if(a)d.setAttribute('data-aud',a);if(localStorage.getItem('lbv-todos')==='0')d.removeAttribute('data-todos');else if(localStorage.getItem('lbv-todos')==='1')d.setAttribute('data-todos','')}}catch(e){}</script>
 <link rel="icon" href="{{ '/assets/img/favicon.svg' | prepend: page.rel }}" type="image/svg+xml">
 </head>
@@ -46,6 +46,6 @@
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 {% include dev.html %}
-<script src="{{ '/assets/js/site.js' | prepend: page.rel }}" defer></script>
+<script src="{{ '/assets/js/site.js' | prepend: page.rel }}?v={{ site.time | date: '%s' }}" defer></script>
 </body>
 </html>

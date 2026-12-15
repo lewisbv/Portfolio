@@ -128,7 +128,7 @@
       cur = (i + pics.length) % pics.length;
       var im = pics[cur], cap = im.closest('figure') && im.closest('figure').querySelector('figcaption');
       lbImg.src = im.currentSrc || im.src; lbImg.alt = im.alt;
-      lbCap.textContent = cap ? cap.textContent : (im.alt || '');
+      lbCap.textContent = cap ? cap.textContent : '';  /* no caption for photos without one, e.g. the photos of me */
     };
     var open = function (i) { lastFocus = document.activeElement; show(i); lb.classList.add('open'); lb.querySelector('.lb-close').focus(); };
     var close = function () { lb.classList.remove('open'); if (lastFocus) lastFocus.focus(); };
