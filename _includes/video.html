@@ -1,0 +1,14 @@
+{%- comment -%}
+  Usage: {% include video.html youtube="VIDEO_ID" caption="..." %}
+     or: {% include video.html drive="DRIVE_FILE_ID" caption="..." %}
+{%- endcomment -%}
+<figure class="fig video reveal{% if include.class %} {{ include.class }}{% endif %}">
+  <div class="frame{% if include.vertical %} vertical{% endif %}">
+  {%- if include.youtube -%}
+    <iframe src="https://www.youtube-nocookie.com/embed/{{ include.youtube }}?rel=0" title="{{ include.title | default: include.caption | escape }}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
+  {%- elsif include.drive -%}
+    <iframe src="https://drive.google.com/file/d/{{ include.drive }}/preview" title="{{ include.title | default: include.caption | escape }}" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>
+  {%- endif -%}
+  </div>
+  {%- if include.caption %}<figcaption>{{ include.caption | markdownify | remove: '<p>' | remove: '</p>' | strip }}</figcaption>{% endif %}
+</figure>

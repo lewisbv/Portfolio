@@ -1,0 +1,28 @@
+<div class="filters">
+  <div class="seg" role="group" aria-label="Sort projects">
+    <button type="button" data-sort="featured" aria-pressed="true">Featured</button>
+    <button type="button" data-sort="newest" aria-pressed="false">Newest</button>
+    <button type="button" data-sort="oldest" aria-pressed="false">Oldest</button>
+  </div>
+  <div class="filter-group">
+    <label for="type-filter">Type</label>
+    <select id="type-filter" class="pill">
+      <option value="all">All projects</option>
+      <option value="Work">Work</option>
+      <option value="Research">Research</option>
+      <option value="School">School</option>
+      <option value="Personal">Personal</option>
+    </select>
+  </div>
+</div>
+<div class="skills" role="group" aria-label="Filter by skill">
+  {%- for s in site.data.projects.skill_list %}
+  <button type="button" class="chip" data-skill="{{ s }}" aria-pressed="false">{{ s }}</button>
+  {%- endfor %}
+</div>
+<p class="result-note" id="result-note" aria-live="polite"></p>
+<div class="grid" id="project-grid">
+  {%- for p in site.data.projects.projects %}
+  {% include tile.html p=p i=forloop.index %}
+  {%- endfor %}
+</div>

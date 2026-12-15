@@ -1,0 +1,13 @@
+{%- assign p = include.p -%}
+<a class="tile reveal" href="{{ p.url | relative_url }}" data-order="{{ include.i }}" data-date="{{ p.date }}" data-type="{{ p.type }}" data-skills="{{ p.skills | join: '|' }}">
+  <div class="ph">
+    {%- assign v = site.data.images[p.tile] -%}
+    {%- if v and v != "" -%}
+    <img src="{% include src.html k=p.tile %}" alt="" loading="lazy">
+    {%- else -%}
+    <div class="noimg">{{ p.title }}</div>
+    {%- endif -%}
+    <div class="tags"><span>{{ p.type }}</span>{% for s in p.skills limit:3 %}<span>{{ s }}</span>{% endfor %}</div>
+  </div>
+  <div class="label"><b>{{ p.title }}</b>{% if p.when != "" %}<small>{{ p.when }}</small>{% endif %}</div>
+</a>

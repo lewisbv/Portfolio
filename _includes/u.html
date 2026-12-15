@@ -1,0 +1,2 @@
+{%- comment -%} Audience switch for short bits of text: {% include u.html ch="2.4 km" us="1.5 miles" %} {%- endcomment -%}
+{%- if site.audience == "ch" -%}{{ include.ch }}{%- else -%}{{ include.us }}{%- endif -%}

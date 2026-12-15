@@ -1,0 +1,123 @@
+# The project grid on the home page is built from this list.
+#
+#   title    tile label
+#   url      page link
+#   tile     image name from _data/images.yml
+#   type     School, Work, Research or Personal (the "Type" filter)
+#   skills   any of the names in skill_list below (the "Skills" filter)
+#   when     shown on the tile, e.g. "2026" or "2020–21"
+#   date     used for Newest / Oldest sorting (YYYY-MM or YYYY-MM-DD; a guess is fine)
+#            Dates marked 'guess' keep the old site's order but the month is approximate.
+#
+# The order of this list is the "Featured" order, which is the default view.
+
+skill_list:
+  - Drones & Flight
+  - Autonomy & ROS 2
+  - Computer Vision
+  - Controls
+  - Electronics
+  - Embedded & Arduino
+  - CAD
+  - 3D Printing
+  - Fabrication
+  - Manufacturing
+  - Testing & Data
+  - Software
+
+projects:
+  - title: GT Robotics Capstone Project
+    url: /capstone
+    tile: tile-capstone
+    type: Research
+    when: 2026
+    date: 2026-01
+    skills: [Drones & Flight, Autonomy & ROS 2, Computer Vision, Electronics, CAD, 3D Printing, Testing & Data, Software]
+
+  - title: Long-Range FPV Drone
+    url: /long-range-fpv-drone
+    tile: tile-fpv
+    type: Personal
+    when: ""
+    date: 2020-12-01
+    skills: [Drones & Flight, CAD, 3D Printing, Fabrication, Electronics]
+
+  - title: Joby Battery Module Manufacturing
+    url: /joby
+    tile: tile-joby
+    type: Work
+    when: 2026
+    date: 2026-05
+    skills: [Manufacturing, Testing & Data, Electronics, Software]
+
+  - title: ROS2 Autonomous Navigation
+    url: /ros2-autonomous-navigation
+    tile: tile-ros2
+    type: School
+    when: 2025
+    date: 2025-09
+    skills: [Autonomy & ROS 2, Computer Vision, Controls, Software]
+
+  - title: Automatic Syringe Capping Machine
+    url: /automatic-syringe-capping-machine
+    tile: tile-syringe
+    type: School
+    when: 2023
+    date: 2023-04
+    skills: [Electronics, Embedded & Arduino, CAD, Fabrication, Manufacturing]
+
+  - title: Personal Projects
+    url: /personal-projects
+    tile: tile-personal
+    type: Personal
+    when: ""
+    date: 2022-12
+    skills: [3D Printing, CAD, Software]
+
+  - title: Custom-Built Hot Tub
+    url: /custom-built-hot-tub
+    tile: tile-hottub
+    type: Personal
+    when: ""
+    date: 2022-06
+    skills: [Fabrication, Testing & Data]
+
+  - title: Starting Block Optimization
+    url: /starting-block-optimization
+    tile: tile-startingblock
+    type: School
+    when: ""
+    date: 2021-12
+    skills: [Electronics, Embedded & Arduino, Testing & Data]
+
+  - title: Two Link Serial Plotter
+    url: /two-link-serial-plotter
+    tile: tile-plotter
+    type: School
+    when: ""
+    date: 2021-05
+    skills: [Controls, Embedded & Arduino, CAD, Fabrication]
+
+  - title: Arduino Game
+    url: /arduino-game
+    tile: tile-arduino
+    type: School
+    when: ""
+    date: 2020-12-15
+    skills: [Electronics, Embedded & Arduino, Fabrication, Software]
+
+  - title: 3D Printed Hovercraft
+    url: /3d-printed-hovercraft
+    tile: tile-hovercraft
+    type: Personal
+    when: 2020
+    date: 2020-11-26
+    skills: [Drones & Flight, CAD, 3D Printing]
+
+  - title: Battle Bot
+    url: /battle-bot
+    tile: tile-battlebot
+    type: School
+    when: 2020
+    date: 2020-10
+    skills: [Drones & Flight, Electronics, Fabrication, CAD]
