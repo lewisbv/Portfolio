@@ -31,7 +31,11 @@ a{color:var(--link);text-underline-offset:2px}
 a:hover{color:var(--band-deep)}
 h1,h2,h3,h4{font-weight:300;line-height:1.2;margin:0 0 .5em}
 p{margin:0 0 1.1em}
-mark.todo{background:#fff1a8;color:#3a3000;padding:0 .2em;border-radius:4px}
+mark.todo{background:none;color:inherit}
+html[data-todos] mark.todo{background:#fff1a8;color:#3a3000;padding:0 .2em;border-radius:4px}
+html:not([data-todos]) .fig-missing,html:not([data-todos]) .todo-only{display:none!important}
+/* audience switch: both versions are in the page, CSS shows one */
+html[data-aud="ch"] .only-us,html[data-aud="us"] .only-ch{display:none!important}
 .skip{position:absolute;left:-999px;top:0;background:#fff;padding:8px 12px;z-index:100}
 .skip:focus{left:8px}
 :focus-visible{outline:3px solid #8cc4e6;outline-offset:2px;border-radius:4px}
@@ -237,3 +241,33 @@ select.pill{font:inherit;font-size:.92rem;border:1px solid var(--line);border-ra
   *,*::before,*::after{animation:none !important;transition:none !important}
   .reveal{opacity:1;transform:none}
 }
+
+/* resume hero */
+.page-hero .sub.big{font-size:clamp(1.2rem,2.2vw,1.45rem);max-width:820px}
+.hero-btns{margin:20px 0 0;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.band .btn-light,.btn-light{background:#fff;color:var(--blue)}
+.band .btn-light:hover,.btn-light:hover{background:#e9f2f7;color:var(--blue)}
+.btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.7)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+
+/* toast (email copied) */
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1d2a33;color:#fff;border-radius:999px;padding:10px 18px;font-size:.95rem;box-shadow:0 10px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:opacity .3s var(--ease),transform .3s var(--ease);z-index:60;max-width:calc(100vw - 32px)}
+.toast.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.toast a{color:#9fd3ef;margin-left:10px}
+
+/* dev panel (only with ?dev) */
+.devpanel{display:none}
+html.dev .devpanel{display:block;position:fixed;right:16px;bottom:16px;z-index:70;font-size:.88rem;color:#1d2a33}
+.dev-toggle{position:absolute;right:0;bottom:0;border:0;border-radius:999px;background:#1d2a33;color:#fff;font:700 .8rem Lato,sans-serif;padding:8px 14px;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.dev-body{width:260px;margin-bottom:44px;background:#fff;border-radius:14px;padding:14px 16px;box-shadow:0 14px 40px rgba(0,0,0,.22);border:1px solid #e3e8ec}
+.devpanel.closed .dev-body{display:none}
+.dev-h{margin:0 0 6px;font-weight:700;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:#6b7a85}
+.dev-h:not(:first-child){margin-top:12px}
+.dev-seg{display:flex;background:#eef2f5;border-radius:999px;padding:3px}
+.dev-seg button{flex:1;border:0;background:none;border-radius:999px;padding:6px 0;font:700 .85rem Lato,sans-serif;color:#44525c;cursor:pointer}
+.dev-seg button.on{background:var(--blue);color:#fff}
+.dev-note{margin:8px 0 0;color:#6b7a85}
+.dev-check{display:flex;gap:8px;align-items:center;margin-top:10px;cursor:pointer}
+.dev-links{list-style:none;margin:0;padding:0}
+.dev-links li{margin:3px 0}
+.devpanel a{color:var(--blue)}

@@ -1,0 +1,214 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% \usepackage[scaled]{helvet}
+% \usepackage[T1]{fontenc}
+% \renewcommand\familydefault{\sfdefault}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.0in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-10pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-7pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[5][]{
+  \vspace{-2pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#2} & #3 \\
+    \textit{\small#4} & \textit{\small #5} \\
+  \end{tabular*}
+  \ifx&#1&%
+  \else
+    {\small \textbf{Coursework}{: #1}}%
+  \fi
+  \vspace{-6pt}
+}
+
+\newcommand{\resumeSubheadingWithCoursework}[5][]{
+  \vspace{-2pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#2} & #3 \\
+    {\small#4} & \textit{\small #5} \\
+  \end{tabular*}
+  \ifx&#1&%
+  \else
+    \vskip -3pt
+    \noindent{\small \textbf{Coursework}\textit{: #1}\par}
+    \vspace{-4pt}
+  \fi
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-7pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+
+% \ask{...} prints red text for open questions; none left in this version.
+\newcommand{\ask}[1]{\textcolor{red}{[#1]}}
+
+\begin{document}
+\begin{center}
+    \textbf{\Huge \scshape Lewis Busch-Vogel} \\ \vspace{1pt}
+    \normalsize \textbf{Portfolio: \href{https://www.lewisbuschvogel.com}{\underline{lewisbuschvogel.com}}} \\ \vspace{2pt}
+    \small +1 (973) 477-8091 $|$ \href{mailto:lewbv12@gmail.com}{\underline{lewbv12@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/lewisbuschvogel/}{\underline{linkedin.com/in/lewisbuschvogel}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheadingWithCoursework
+    [Advanced Mobile Robotics, Rotorcraft Aeromechanics, Orbital Mechanics, Intro to Robotics Research]
+    {Georgia Institute of Technology}{Atlanta, GA}
+    {\textbf{M.S. in Robotics} (Aerospace Engineering) $|$ GPA: 4.00/4.00}{Expected May 2027}
+  \resumeSubheadingWithCoursework
+    {Tufts University}{Medford, MA}
+    {\textbf{B.S. in Mechanical Engineering}, Minor in Computer Science $|$ Magna Cum Laude, GPA: 3.72/4.00}{May 2023}
+\resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\vspace{-9pt}
+\section{Experience}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Battery Module Manufacturing Engineering Intern}{May 2026 -- Aug 2026}
+    {Joby Aviation}{San Carlos, CA}
+    \resumeItemListStart
+      \resumeItem{Replaced legacy equipment with a custom heated vacuum frame press for curing silicone onto battery module subassemblies, improving reliability and cutting cycle time by 25\% per subassembly; worked with an integrator on scaled-up presses}
+      \resumeItem{Qualified the new process for flight: wrote qualification documentation backed by 180$^\circ$ coupon peel tests and full module stack system tests}
+      \resumeItem{Built an API to automate control and data logging for AR Hypot electrical safety testers; integrated it with the SCADA team into an Ignition project that auto-populates ION records, reusable across the line}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Manufacturing Engineer}{Sep 2023 -- Jun 2025}
+    {Pulpdent}{Watertown, MA}
+    \resumeItemListStart
+      \resumeItem{Led CAD design of automated filling and packaging machines in an ISO 9001 / FDA-regulated plant; built a production prototype of my senior design syringe capping machine}
+      \resumeItem{Retrofitted existing filling robots with custom pneumatics, fixtures and code to perform two new functions, cutting production time by up to 75\%}
+      \resumeItem{Directed an intern team for 9 weeks, setting goals and teaching fundamentals, to deliver a pneumatic filling machine that raised production efficiency by 25\%}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Engineering Intern}{Summer 2022}
+    {American Robotics}{Waltham, MA}
+    \resumeItemListStart
+      \resumeItem{Designed and built stiffened thrust test stands, then ran motor and propeller efficiency tests and built Python flight models that informed propulsion selection and flight-planning algorithms}
+      \resumeItem{Designed and released 3D-printed hardware fixes for 10 field-deployed autonomous drone base stations}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------RESEARCH & LEADERSHIP-----------
+\vspace{-9pt}
+\section{Research \& Leadership}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Graduate Researcher \& M.S. Capstone, LUNAR Lab (Prof.\ Lu Gan)}{Jan 2026 -- Present}
+    {Open-source multi-drone system for decentralized autonomous exploration}{Atlanta, GA}
+    \resumeItemListStart
+      \resumeItem{Lead hardware and electronics for four 7-inch autonomous quadcopters; wrote the ROS 2 bridge from cuVSLAM to PX4 EKF2 on Cube Orange+ flight controllers, enabling GPS-free position control}
+      \resumeItem{Set up PX4 EKF2 to fly on VIO alone (rangefinder optional), auto-offboard switching and autonomous takeoff/landing, and designed a hot-swap battery loom that keeps the Jetson Orin NX running}
+      \resumeItem{Capstone: developing airborne IR motion capture on the fleet, validated against Vicon; a Monte Carlo error model showed attitude error dominates (1$^\circ$ $\approx$ 9 cm) and reference markers cut it to 2--6 mm}
+      \resumeItem{Built an IR camera bench rig (1 MP global shutter, 850 nm illumination, bandpass filter) and measured 0.066 px (0.07 mm) marker centroid noise at 1 m over 3,000 frames}
+      \resumeItem{Co-authoring a journal paper on the fleet with the lab, in preparation}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Avionics \& Autonomy Lead, GT Drone, RC \& Experimental Aircraft Club}{Sep 2025 -- Apr 2026}
+    {\textbf{1st Place}, Vertical Flight Society Design-Build-Vertical Flight Competition 2026}{Atlanta, GA}
+    \resumeItemListStart
+      \resumeItem{Owned the avionics power system and Cube Orange+ flight controller; fixed Here4 GPS harness and ArduPilot configuration faults to keep the aircraft flight-ready}
+          \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\vspace{-9pt}
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{Mechanical}{: SolidWorks, Fusion 360, Onshape, GD\&T, FEA, COMSOL, DFM, CNC milling, lathe, 3D printing} \\
+    \textbf{Electrical \& Avionics}{: Wiring harnesses, soldering, pneumatics, ArduPilot, LoRa, Raspberry Pi, Arduino, LabVIEW} \\
+    \textbf{Software}{: Python, C/C++, MATLAB, ROS 2, PX4, cuVSLAM, NVIDIA Jetson, Ignition SCADA} \\
+    \textbf{Other}{: FAA Part 107 certified at 16; founded drone imaging business BV Aerials (2017--2023)}
+  }}
+\end{itemize}
+
+\end{document}

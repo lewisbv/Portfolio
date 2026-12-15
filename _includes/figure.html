@@ -9,7 +9,7 @@
   <img src="{% include src.html k=include.k %}" alt="{{ include.alt | escape }}" loading="lazy">
   {%- if include.caption %}<figcaption>{{ include.caption | markdownify | remove: '<p>' | remove: '</p>' | strip }}</figcaption>{% endif %}
 </figure>
-{%- elsif site.show_todos -%}
+{%- else -%}
 <figure class="fig fig-missing reveal{% if include.class %} {{ include.class }}{% endif %}">
   <div class="missing">Photo slot: {{ include.todo | default: include.k }}</div>
   {%- if include.caption %}<figcaption>{{ include.caption | markdownify | remove: '<p>' | remove: '</p>' | strip }}</figcaption>{% endif %}

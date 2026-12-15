@@ -102,7 +102,5 @@ At each step I measure marker error against Vicon, so the gain from each step is
 - Journal paper on the fleet: in preparation
 - [LUNAR Lab, Georgia Tech](https://sites.gatech.edu/lunarlab) · [Prof. Lu Gan](https://sites.gatech.edu/lunarlab/lgan)
 - My code and projects on [GitHub](https://github.com/lewisbv)
-{%- if site.show_todos %}
-- {% include todo.html t="[Midpoint review slides (PDF): export the 13-slide deck as a PDF, add it to assets/docs/, and link it here]" %}
-{%- endif %}
+- {:.todo-only} {% include todo.html t="[Midpoint review slides (PDF): export the 13-slide deck as a PDF, add it to assets/docs/, and link it here]" %}
 </div>
