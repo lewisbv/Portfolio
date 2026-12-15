@@ -65,4 +65,4 @@ Due to the geometry of the TPU part, printing requires mid-print assembly as wel
 </div>
 </div>
 
-<p class="center" style="margin-top:30px">Looking for the FPV backpack? It now lives on the <a href="{{ '/long-range-fpv-drone' | relative_url }}#fpv-field-backpack">Long-Range FPV Drone</a> page.</p>
+<p class="center" style="margin-top:30px">Looking for the FPV backpack? It now lives on the <a href="{{ '/long-range-fpv-drone' | prepend: page.rel }}#fpv-field-backpack">Long-Range FPV Drone</a> page.</p>

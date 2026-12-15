@@ -1,3 +1,3 @@
 {%- comment -%} Turns an image name from _data/images.yml into a URL. Old Google Site photos only load at =w1280. {%- endcomment -%}
 {%- assign v = site.data.images[include.k] | default: include.k -%}
-{%- if v contains "G:" -%}{{ v | replace_first: "G:", "https://lh7-us.googleusercontent.com/sitesv-images-rt/" }}=w1280{%- else -%}{{ v | relative_url }}{%- endif -%}
+{%- if v contains "G:" -%}{{ v | replace_first: "G:", "https://lh7-us.googleusercontent.com/sitesv-images-rt/" }}=w1280{%- else -%}{{ v | prepend: page.rel }}{%- endif -%}

@@ -5,10 +5,10 @@ nav: resume
 permalink: /resume
 ---
 {%- if site.audience == "ch" -%}
-  {%- assign pdf = '/assets/docs/Lewis-Busch-Vogel-CV-CH.pdf' | relative_url -%}
+  {%- assign pdf = '/assets/docs/Lewis-Busch-Vogel-CV-CH.pdf' | prepend: page.rel -%}
   {%- assign label = 'CV' -%}
 {%- else -%}
-  {%- assign pdf = '/assets/docs/Lewis-Busch-Vogel-Resume.pdf' | relative_url -%}
+  {%- assign pdf = '/assets/docs/Lewis-Busch-Vogel-Resume.pdf' | prepend: page.rel -%}
   {%- assign label = 'Resume' -%}
 {%- endif -%}
 <section class="band page-hero">
