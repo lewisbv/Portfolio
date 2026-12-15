@@ -4,7 +4,7 @@
 # (see "audience" in _config.yml). A key without a suffix shows to both.
 
 home:
-  headline: "Hi. I'm Lewis, a mechanical engineer and roboticist who designs, builds and flies drones. Thanks for taking a look at my work."
+  headline: "Hi. I'm Lewis, a mechanical engineer and roboticist who designs, builds and flies FPV drones. Thanks for taking a look at my work."
   pills:
     - "M.S. Robotics, Georgia Tech, 05/2027"
     - "Available from August 2027"
