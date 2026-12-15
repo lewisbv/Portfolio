@@ -329,3 +329,10 @@ html.dev .devpanel{display:block;position:fixed;right:16px;bottom:16px;z-index:7
   .embed iframe{height:420px}
 }
 .hero .where{display:flex;flex-direction:column;align-items:flex-start;gap:6px}.hero .where span{margin:0}
+
+/* specs in two columns of pairs (FPV page) */
+@media (min-width:821px){
+  .specs.wide dl{grid-template-columns:max-content 1fr max-content 1fr;column-gap:0}
+  .specs.wide dd{padding-right:28px}
+  .specs.wide dl > :nth-last-child(-n+4){border-bottom:0}
+}
