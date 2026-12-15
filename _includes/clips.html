@@ -2,8 +2,6 @@
   Several YouTube videos in one frame, with a button for each.
   Usage: {% include clips.html videos="ID1|Title 1;ID2|Title 2;ID3|Title 3" caption="..." %}
   A start time can follow the ID: "ID1@132|Title" starts at 2:12.
-  A thumbnail can follow the title: "ID1|Title|/assets/img/video/x.jpg". The
-  video then shows that picture with a play button and loads on click.
 {%- endcomment -%}
 {%- assign vids = include.videos | split: ";" -%}
 <figure class="fig video clips reveal{% if include.class %} {{ include.class }}{% endif %}">
@@ -11,12 +9,7 @@
   {%- assign f = v | split: "|" -%}
   {%- assign idt = f[0] | split: "@" -%}
   <div class="frame{% if include.vertical %} vertical{% endif %}{% if forloop.first %} on{% endif %}">
-    {%- capture yt %}https://www.youtube-nocookie.com/embed/{{ idt[0] }}?rel=0{% if idt[1] %}&amp;start={{ idt[1] }}{% endif %}{% endcapture -%}
-    {%- if f[2] %}
-    <button type="button" class="poster" data-src="{{ yt }}&amp;autoplay=1" data-title="{{ f[1] }}" aria-label="Play {{ f[1] }}"><img src="{{ f[2] | prepend: page.rel }}" alt="{{ f[1] }}" loading="lazy"><span class="play" aria-hidden="true"></span></button>
-    {%- else %}
-    <iframe {% if forloop.first %}src{% else %}data-src{% endif %}="{{ yt }}" title="{{ f[1] }}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
-    {%- endif %}
+    <iframe {% if forloop.first %}src{% else %}data-src{% endif %}="https://www.youtube-nocookie.com/embed/{{ idt[0] }}?rel=0{% if idt[1] %}&amp;start={{ idt[1] }}{% endif %}" title="{{ f[1] }}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
   </div>
   {%- endfor %}
   <div class="clip-nav" role="group" aria-label="Videos">

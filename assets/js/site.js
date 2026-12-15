@@ -153,17 +153,6 @@
     });
   }
 
-  /* video thumbnails: load the player only when the thumbnail is clicked */
-  document.querySelectorAll('.video .poster').forEach(function (p) {
-    p.addEventListener('click', function () {
-      var ifr = document.createElement('iframe');
-      ifr.src = p.getAttribute('data-src'); ifr.title = p.getAttribute('data-title');
-      ifr.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen';
-      ifr.setAttribute('allowfullscreen', '');
-      p.parentNode.appendChild(ifr);
-    });
-  });
-
   /* video clip carousels: buttons switch between clips of one video */
   document.querySelectorAll('.clips').forEach(function (c) {
     var frames = c.querySelectorAll('.frame'), btns = c.querySelectorAll('.clip-nav button');
@@ -172,8 +161,6 @@
         frames.forEach(function (f, j) {
           var on = j === i; f.classList.toggle('on', on);
           var ifr = f.querySelector('iframe');
-          if (!ifr) return;
-          if (f.querySelector('.poster')) { if (!on) f.removeChild(ifr); return; } /* back to its thumbnail */
           if (on && !ifr.src) ifr.src = ifr.getAttribute('data-src');
           if (!on && ifr.src) { ifr.setAttribute('data-src', ifr.src); ifr.removeAttribute('src'); }
         });
