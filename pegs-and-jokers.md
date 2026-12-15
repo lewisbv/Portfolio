@@ -33,6 +33,9 @@ This integration meant my automation code had to seamlessly interface with Ryo's
 {% include figure.html k="pegs-8-ui" alt="The 8 player Pegs & Jokers board with the full user interface." caption="8 player Pegs & Jokers featuring the full UI" %}
 </div>
 
+{%- comment -%} Tabletop Simulator and card box: shown only with placeholder highlighting on (dev panel) until filled in. Remove this wrapper div when done. {%- endcomment %}
+<div class="todo-only" markdown="1">
+
 ## Tabletop Simulator Version
 
 {% include todo.html t="[What you've built in Tabletop Simulator: what it adds over the Sheets version (3D board, physics, scripting?), what you scripted yourself, how many people play it, and a link if it's on the Steam Workshop.]" %}
@@ -49,4 +52,6 @@ This integration meant my automation code had to seamlessly interface with Ryo's
 <div class="figs-2" markdown="1">
 {% include figure.html k="pegs-box-1" todo="the cardboard box open with the 3D printed inserts in place" alt="[Describe the photo]" caption="[Caption]" %}
 {% include figure.html k="pegs-box-2" todo="the inserts on their own, or the CAD model" alt="[Describe the photo]" caption="[Caption]" %}
+</div>
+
 </div>

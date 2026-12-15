@@ -20,7 +20,7 @@ audience: ch
 
 # true highlights [bracketed placeholders] in yellow and shows empty photo
 # slots, so they are easy to find. Set to false before sharing the site.
-show_todos: true
+show_todos: false
 
 # Contact links (footer and About page)
 email: lewbv12@gmail.com
