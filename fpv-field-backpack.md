@@ -15,4 +15,5 @@ The shell already fits a fireproof battery box, which left just enough room for 
 {% include figure.html k="fpv-backpack-open" alt="The two 3D-printed backpack inserts with their hinged lids open." caption="The two inserts with their lids open." %}
 </div>
 
+{% comment %}When the Racing Drone page is finished and unhidden, change this link to [Racing Drone](./racing-drone).{% endcomment %}
 The drone it carries is my [Long-Range FPV Drone](./long-range-fpv-drone).

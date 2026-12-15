@@ -23,7 +23,7 @@ stats:
 
 <div class="split" markdown="1">
 <div markdown="1">
-This project was completed for ME74: Senior Design, with my teammates Thomas Wiesenberg, Kelly MacDonald, and Maddie Albert. This machine was designed to live on an operator's desk and accept individually filled syringes and large amounts of caps. Each syringe's cap is installed with a consistent torque and deposited into a collection bin.
+This project was completed for ME74: Senior Design, with my teammates [Thomas Wiesenberg](https://www.linkedin.com/in/tom-wiesenberg-4767981b2/), [Kelly MacDonald](https://www.linkedin.com/in/kelly--macdonald/), and [Maddie Albert](https://www.linkedin.com/in/maddiealbert12/). This machine was designed to live on an operator's desk and accept individually filled syringes and large amounts of caps. Each syringe's cap is installed with a consistent torque and deposited into a collection bin.
 
 The goal of this machine was to automate the repetitive process of manually capping upwards of 1000 syringes per day with a cost-effective and easily reproducible design solution.
 

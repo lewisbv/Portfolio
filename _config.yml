@@ -2,7 +2,7 @@
 #  Site settings for lewisbuschvogel.com (GitHub Pages + Jekyll)
 # ---------------------------------------------------------------
 title: Lewis Busch-Vogel
-description: Mechanical engineer, roboticist, drone builder and FPV pilot. Portfolio of drone, robotics and mechanical design projects.
+description: Mechanical engineer and roboticist who designs, builds and flies drones. Portfolio of drone, robotics and mechanical design projects.
 # Internal links and assets use page-relative paths (page.rel = "."), so the
 # same build works at lewisbuschvogel.com and at lewisbv.github.io/Portfolio,
 # whichever address GitHub Pages built it for.

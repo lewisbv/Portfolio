@@ -4,18 +4,27 @@
 # (see "audience" in _config.yml). A key without a suffix shows to both.
 
 home:
-  headline: "Hi. I'm Lewis, a mechanical engineer, roboticist, drone builder and FPV pilot. Thanks for taking a look at my work."
+  headline: "Hi. I'm Lewis, a mechanical engineer and roboticist who designs, builds and flies drones. Thanks for taking a look at my work."
   pills:
     - "M.S. Robotics, Georgia Tech, 05/2027"
     - "Available from August 2027"
 
 about:
-  intro: |
-    I'm Lewis Busch-Vogel, a driven tinkerer, roboticist, and creator. I started with hobby-grade remote control vehicles, which grew into home-built FPV and racing drones, custom 360° aerial photography rigs, and my own aerial imaging business, BV Aerials. I took the skills I learned in my free time into the classroom, studying mechanical engineering and computer science at Tufts University.
+  # The About Me text has a Swiss and a US version. Preview either with the dev panel (?dev).
+  intro_ch: |
+    I'm Lewis Busch-Vogel, a mechanical engineer working on drones and robotics. I started with hobby RC, which turned into building FPV and racing drones, a 360° aerial camera rig, and my own aerial imaging business, BV Aerials, which I ran from 2017 to 2023.
 
-    After two years as a manufacturing engineer at Pulpdent, I'm now finishing an M.S. in Robotics through Georgia Tech's School of Aerospace Engineering, graduating in May 2027. In Prof. Lu Gan's LUNAR Lab I work on a four-drone autonomous fleet that flies without GPS, and my [capstone](./capstone) builds airborne infrared motion capture on top of it. In summer 2026 I interned on the battery module manufacturing team at Joby Aviation.
-  looking_ch: "I'm looking for full-time engineering roles in Switzerland starting in August 2027, in drones, aerospace, and robotics. Please explore my portfolio if you're interested in the details of my work, and thank you for stopping by."
-  looking_us: "I'm looking for full-time engineering roles starting in August 2027 in drones, aerospace, and robotics. Please explore my portfolio if you're interested in the details of my work, and thank you for stopping by."
+    I studied mechanical engineering with a minor in computer science at Tufts University, then worked for two years as a manufacturing engineer at Pulpdent, designing automated filling and packaging equipment in an ISO 9001 and FDA-regulated plant. In summer 2026 I interned on the battery module manufacturing team at Joby Aviation.
+
+    I'm now finishing an M.S. in Robotics at Georgia Tech's School of Aerospace Engineering, graduating in May 2027. In Prof. Lu Gan's LUNAR Lab I lead the hardware and electronics for a four-drone fleet that flies without GPS, and my [capstone](./capstone) adds airborne infrared motion capture to it.
+  intro_us: |
+    I'm Lewis Busch-Vogel, a mechanical engineer working on drones and robotics. I started with hobby RC, which turned into building FPV and racing drones, a 360° aerial camera rig, and my own aerial imaging business, BV Aerials, which I ran from 2017 to 2023. I've held an FAA Part 107 commercial drone license since I was 16.
+
+    I studied mechanical engineering with a minor in computer science at Tufts, then spent two years as a manufacturing engineer at Pulpdent, designing automated filling and packaging equipment for FDA-regulated production. In summer 2026 I interned on Joby Aviation's battery module manufacturing team.
+
+    Now I'm finishing an M.S. in Robotics at Georgia Tech (May 2027). In Prof. Lu Gan's LUNAR Lab I lead the hardware and electronics for a four-drone fleet that flies without GPS, and my [capstone](./capstone) adds airborne infrared motion capture to it. I was also the avionics and autonomy lead for Georgia Tech's drone club team that took first place at the Vertical Flight Society's 2026 Design-Build-Vertical Flight competition.
+  looking_ch: "I'm looking for a full-time engineering role in Switzerland from August 2027, in drones, aerospace or robotics. My projects go into more detail. Thanks for stopping by."
+  looking_us: "I'm looking for a full-time engineering role starting August 2027 in drones, aerospace or robotics, ideally one that covers design, building and flight testing. My projects go into more detail. Thanks for stopping by."
   facts_ch:
     - "U.S. citizen, will need a Swiss work permit"
     - "Available from August 2027"
@@ -23,6 +32,7 @@ about:
   facts_us:
     - "U.S. citizen"
     - "Available from August 2027"
+  languages: "English (native), Spanish (A2), French (A1)"
 
 resume:
-  subtitle: "M.S. Robotics, Georgia Tech · Mechanical engineer, drone builder and FPV pilot"
+  subtitle: "M.S. Robotics, Georgia Tech · Mechanical engineer and roboticist"

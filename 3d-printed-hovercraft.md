@@ -25,7 +25,7 @@ stats:
 
 <div class="split" markdown="1">
 <div markdown="1">
-While stuck on campus over Thanksgiving break due to Covid, Tom Wiesenberg and I decided to design and build a 3D printed hovercraft based on spare drone parts left over from prior builds. We had the idea of modifying the 'Tiny Whoover' concept that I had read about a few years prior.
+While stuck on campus over Thanksgiving break due to Covid, [Tom Wiesenberg](https://www.linkedin.com/in/tom-wiesenberg-4767981b2/) and I decided to design and build a 3D printed hovercraft based on spare drone parts left over from prior builds. We had the idea of modifying the 'Tiny Whoover' concept that I had read about a few years prior.
 
 Tiny Whoover hovercrafts are a derivation of 'Tiny Whoops', which are micro drones that enable FPV (First Person View) flight within confined spaces. Typically, Tiny Whoovers require the destruction of the donor Tiny Whoop, which we sought to avoid.
 

@@ -89,13 +89,25 @@
     var items = Array.prototype.filter.call(g.children, function (c) { return c.matches('figure, .video, .fig'); });
     if (items.length !== 3) return;
     g.classList.add('swap');
+    /* the last item is the hero photo: move it to the middle, where it starts big */
+    g.insertBefore(items[2], items[1]);
+    items = [items[0], items[2], items[1]];
+    /* every item gets a caption to show when it is big (its alt text if it has none) */
+    items.forEach(function (it) {
+      if (it.querySelector('figcaption')) return;
+      var im = it.querySelector('img'), t = im ? im.alt : (it.querySelector('iframe') || {}).title;
+      if (!t) return;
+      var fc = document.createElement('figcaption'); fc.textContent = t; it.appendChild(fc);
+    });
+    var hint = function (it, big) { it.setAttribute('title', big ? '' : 'Click to make this one big'); };
     var setBig = function (i) {
       items.forEach(function (it, j) {
         it.classList.toggle('big', j === i);
         g.style.setProperty('--g' + (j + 1), j === i ? '2fr' : '1fr');
+        hint(it, j === i);
       });
     };
-    setBig(2);
+    setBig(1);
     items.forEach(function (it, i) {
       it.addEventListener('click', function (ev) {
         if (it.classList.contains('big')) return; /* big photo: lightbox handles it */

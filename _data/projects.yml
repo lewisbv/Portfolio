@@ -76,7 +76,7 @@ projects:
     type: Personal
     when: ""
     date: 2021-06   # guess
-    draft: true
+    hidden: true   # unhide when the page is finished
     skills: [Drones & Flight, Electronics, Software]
 
   - title: Pegs & Jokers
@@ -89,7 +89,7 @@ projects:
 
   - title: DJI 360° Modification
     url: /dji-360-modification
-    tile: fpv-360-a
+    tile: dji-360-drone
     type: Personal
     when: ""
     date: 2019-06   # guess
@@ -101,7 +101,7 @@ projects:
     type: Personal
     when: In progress
     date: 2026-12
-    draft: true
+    hidden: true   # unhide when the page is finished
     skills: [CAD, 3D Printing, Electronics, Embedded & Arduino]
 
   - title: Custom-Built Hot Tub
