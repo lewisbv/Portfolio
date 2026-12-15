@@ -8,6 +8,8 @@
 #   when     shown on the tile, e.g. "2026" or "2020–21"
 #   date     used for Newest / Oldest sorting (YYYY-MM or YYYY-MM-DD; a guess is fine)
 #            Dates marked 'guess' keep the old site's order but the month is approximate.
+#   draft    true hides the tile from visitors until the page is filled in
+#            (it still shows when placeholders are highlighted in the dev panel)
 #
 # The order of this list is the "Featured" order, which is the default view.
 
@@ -66,13 +68,39 @@ projects:
     date: 2023-04
     skills: [Electronics, Embedded & Arduino, CAD, Fabrication, Manufacturing]
 
-  - title: Personal Projects
-    url: /personal-projects
-    tile: tile-personal
+  - title: Racing Drone
+    url: /racing-drone
+    tile: racing-hero
+    type: Personal
+    when: ""
+    date: 2021-06   # guess
+    draft: true
+    skills: [Drones & Flight, Electronics, Software]
+
+  - title: Pegs & Jokers
+    url: /pegs-and-jokers
+    tile: personal-3
     type: Personal
     when: ""
     date: 2022-12
-    skills: [3D Printing, CAD, Software]
+    skills: [Software, 3D Printing, CAD]
+
+  - title: DJI 360° Modification
+    url: /dji-360-modification
+    tile: fpv-360-a
+    type: Personal
+    when: ""
+    date: 2019-06   # guess
+    skills: [Drones & Flight, 3D Printing, CAD]
+
+  - title: Watch Winder
+    url: /watch-winder
+    tile: winder-hero
+    type: Personal
+    when: In progress
+    date: 2026-12
+    draft: true
+    skills: [CAD, 3D Printing, Electronics, Embedded & Arduino]
 
   - title: Custom-Built Hot Tub
     url: /custom-built-hot-tub
@@ -81,6 +109,14 @@ projects:
     when: ""
     date: 2022-06
     skills: [Fabrication, Testing & Data]
+
+  - title: Quad Lock Bike Mount
+    url: /quad-lock-bike-mount
+    tile: tile-personal
+    type: Personal
+    when: ""
+    date: 2022-09   # guess
+    skills: [3D Printing, CAD]
 
   - title: Starting Block Optimization
     url: /starting-block-optimization
@@ -120,4 +156,4 @@ projects:
     type: School
     when: 2020
     date: 2020-10
-    skills: [Drones & Flight, Electronics, Fabrication, CAD]
+    skills: [Electronics, Fabrication, CAD]

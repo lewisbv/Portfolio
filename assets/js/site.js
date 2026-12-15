@@ -22,10 +22,72 @@
     els.forEach(function (e) { io.observe(e); });
   }
 
+  /* links that leave the site, and PDFs, open in a new tab */
+  document.querySelectorAll('a[href]').forEach(function (a) {
+    var href = a.getAttribute('href');
+    if (/^mailto:|^#/.test(href) || a.hasAttribute('download')) return;
+    var u; try { u = new URL(href, location.href); } catch (e) { return; }
+    if (u.origin !== location.origin || /\.pdf$/i.test(u.pathname)) {
+      a.target = '_blank'; a.rel = 'noopener';
+    }
+  });
+
+  /* toast */
+  var toast = document.getElementById('toast'), toastT;
+  function showToast(html) {
+    if (!toast) return;
+    toast.innerHTML = html; toast.classList.add('show');
+    clearTimeout(toastT); toastT = setTimeout(function () { toast.classList.remove('show'); }, 4500);
+  }
+
+  /* email button: copy the address instead of launching a mail app */
+  document.querySelectorAll('.js-email').forEach(function (a) {
+    a.addEventListener('click', function (ev) {
+      var email = a.getAttribute('data-email');
+      if (!navigator.clipboard) return; /* fall back to mailto */
+      ev.preventDefault();
+      navigator.clipboard.writeText(email).then(function () {
+        showToast('Copied ' + email + '<a href="mailto:' + email + '">Open mail app</a>');
+      }, function () { location.href = 'mailto:' + email; });
+    });
+  });
+
+  /* dev panel (open any page with ?dev) */
+  var root = document.documentElement, panel = document.getElementById('devpanel');
+  if (panel && root.classList.contains('dev')) {
+    var segs = panel.querySelectorAll('.dev-seg button');
+    var mark = function () { segs.forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-aud') === root.getAttribute('data-aud')); }); };
+    var loadFrames = function () {
+      document.querySelectorAll('iframe[data-src]').forEach(function (f) {
+        if (f.offsetParent !== null) { f.src = f.getAttribute('data-src'); f.removeAttribute('data-src'); }
+      });
+    };
+    segs.forEach(function (b) {
+      b.addEventListener('click', function () {
+        root.setAttribute('data-aud', b.getAttribute('data-aud'));
+        localStorage.setItem('lbv-aud', b.getAttribute('data-aud')); mark(); loadFrames();
+      });
+    });
+    mark(); loadFrames();
+    var todos = document.getElementById('dev-todos');
+    todos.checked = root.hasAttribute('data-todos');
+    todos.addEventListener('change', function () {
+      if (todos.checked) root.setAttribute('data-todos', ''); else root.removeAttribute('data-todos');
+      localStorage.setItem('lbv-todos', todos.checked ? '1' : '0');
+    });
+    var tg = panel.querySelector('.dev-toggle');
+    if (localStorage.getItem('lbv-dev-closed')) { panel.classList.add('closed'); tg.setAttribute('aria-expanded', 'false'); }
+    tg.addEventListener('click', function () {
+      var closed = panel.classList.toggle('closed');
+      tg.setAttribute('aria-expanded', !closed);
+      localStorage.setItem('lbv-dev-closed', closed ? '1' : '');
+    });
+  }
+
   /* project grid: sort + filter */
   var grid = document.getElementById('project-grid');
   if (!grid) return;
-  var tiles = Array.prototype.slice.call(grid.querySelectorAll('.tile'));
+  var tiles = Array.prototype.slice.call(grid.querySelectorAll('.tile')).filter(function (t) { return getComputedStyle(t).display !== 'none'; });
   var state = { sort: 'featured', type: 'all', skill: null };
   var note = document.getElementById('result-note');
 

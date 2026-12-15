@@ -1,0 +1,28 @@
+# Text for the big blocks of the site. Edit here, commit, and the site
+# rebuilds in about a minute. Markdown works (**bold**, [link](url)).
+# Keys ending in _ch show to Swiss employers, _us to American employers
+# (see "audience" in _config.yml). A key without a suffix shows to both.
+
+home:
+  headline: "Hi. I'm Lewis, a mechanical engineer, roboticist, drone builder and FPV pilot. Thanks for taking a look at my work."
+  pills:
+    - "M.S. Robotics, Georgia Tech, 05/2027"
+    - "Available from August 2027"
+
+about:
+  intro: |
+    I'm Lewis Busch-Vogel, a driven tinkerer, roboticist, and creator. I started with hobby-grade remote control vehicles, which grew into home-built FPV and racing drones, custom 360° aerial photography rigs, and my own aerial imaging business, BV Aerials. I took the skills I learned in my free time into the classroom, studying mechanical engineering and computer science at Tufts University.
+
+    After two years as a manufacturing engineer at Pulpdent, I'm now finishing an M.S. in Robotics through Georgia Tech's School of Aerospace Engineering, graduating in May 2027. In Prof. Lu Gan's LUNAR Lab I work on a four-drone autonomous fleet that flies without GPS, and my [capstone](./capstone) builds airborne infrared motion capture on top of it. In summer 2026 I interned on the battery module manufacturing team at [Joby Aviation](./joby).
+  looking_ch: "I'm looking for full-time engineering roles in Switzerland starting in August 2027, in drones, aerospace, and robotics. Please explore my portfolio if you're interested in the details of my work, and thank you for stopping by."
+  looking_us: "I'm looking for full-time engineering roles starting in August 2027 in drones, aerospace, and robotics. Please explore my portfolio if you're interested in the details of my work, and thank you for stopping by."
+  facts_ch:
+    - "U.S. citizen, will need a Swiss work permit"
+    - "Available from August 2027"
+    - "English (native), Spanish (A2), French (A1)"
+  facts_us:
+    - "U.S. citizen"
+    - "Available from August 2027"
+
+resume:
+  subtitle: "M.S. Robotics, Georgia Tech · Mechanical engineer, drone builder and FPV pilot"

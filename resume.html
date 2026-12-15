@@ -4,21 +4,21 @@ title: Resume
 nav: resume
 permalink: /resume
 ---
-{%- if site.audience == "ch" -%}
-  {%- assign pdf = '/assets/docs/Lewis-Busch-Vogel-CV-CH.pdf' | prepend: page.rel -%}
-  {%- assign label = 'CV' -%}
-{%- else -%}
-  {%- assign pdf = '/assets/docs/Lewis-Busch-Vogel-Resume.pdf' | prepend: page.rel -%}
-  {%- assign label = 'Resume' -%}
-{%- endif -%}
+{%- comment -%} Both documents are in the page; CSS shows the one for site.audience. {%- endcomment -%}
+{%- assign docs = "ch|CV|/assets/docs/Lewis-Busch-Vogel-CV-CH.pdf;us|Resume|/assets/docs/Lewis-Busch-Vogel-Resume.pdf" | split: ";" -%}
+{%- for d in docs -%}
+{%- assign f = d | split: "|" -%}
+{%- assign pdf = f[2] | prepend: page.rel -%}
+<div class="only-{{ f[0] }}">
 <section class="band page-hero">
   <div class="wrap">
-    <h1>{{ label }}</h1>
-    <p class="sub">M.S. Robotics, Georgia Tech · Mechanical engineer, drone builder and FPV pilot</p>
-    <p style="margin-top:18px"><a class="btn" style="background:#fff;color:var(--blue)" href="{{ pdf }}" download>Download {{ label }} (PDF)</a></p>
+    <h1>{{ f[1] }}</h1>
+    <p class="sub big">{{ site.data.content.resume.subtitle }}</p>
+    <p class="hero-btns"><a class="btn btn-light" href="{{ pdf }}" download>Download {{ f[1] }} (PDF)</a><a class="btn btn-ghost" href="{{ pdf }}" target="_blank" rel="noopener">Open in a new tab</a></p>
   </div>
 </section>
 <section class="content">
-  <div class="embed reveal"><iframe src="{{ pdf }}#view=FitH" title="{{ label }} PDF" style="height:1100px"></iframe></div>
-  <p class="center" style="text-align:center;margin-top:16px"><a href="{{ pdf }}">Open the PDF in a new tab</a></p>
+  <div class="embed reveal"><iframe {% if f[0] == site.audience %}src{% else %}data-src{% endif %}="{{ pdf }}#view=FitH" title="{{ f[1] }} PDF" style="height:1100px"></iframe></div>
 </section>
+</div>
+{%- endfor %}

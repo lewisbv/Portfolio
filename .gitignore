@@ -3,3 +3,9 @@ vendor/
 _site/
 .jekyll-cache/
 .sass-cache/
+cv/*.aux
+cv/*.log
+cv/*.out
+cv/*.fls
+cv/*.fdb_latexmk
+cv/*.pdf

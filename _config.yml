@@ -10,13 +10,13 @@ description: Mechanical engineer, roboticist, drone builder and FPV pilot. Portf
 # Who the site is written for right now.
 #   ch = Swiss employers (metric units first, relocation line, Swiss CV, languages)
 #   us = American employers (imperial units, US resume)
-# Change this one word and push to switch the whole site.
+# Change this one word and commit to switch the whole site.
+#   (Visitors only ever see this setting; the dev panel previews the other.)
 audience: ch
 
-# Swiss-version facts (only shown when audience is ch)
-relocation_city: Zurich
-available_from: "[month] 2027"
-languages: "English (native), Spanish (A2), French (A1)"
+# Home page banner and About Me text live in _data/content.yml.
+# Open any page with ?dev at the end of the address to get the dev panel:
+# Swiss/US preview, placeholder highlighting and edit links.
 
 # true highlights [bracketed placeholders] in yellow and shows empty photo
 # slots, so they are easy to find. Set to false before sharing the site.
@@ -43,6 +43,7 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - vendor
+  - cv
 
 defaults:
   - scope:

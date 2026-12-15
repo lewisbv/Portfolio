@@ -1,0 +1,25 @@
+{%- comment -%}
+  Dev panel. Hidden for visitors. Open any page with ?dev to turn it on
+  (it stays on in this browser), ?dev=0 to turn it off.
+{%- endcomment -%}
+{%- assign gh = "https://github.com/lewisbv/Portfolio/edit/main/" -%}
+<aside class="devpanel" id="devpanel" aria-label="Dev panel">
+  <button class="dev-toggle" type="button" aria-expanded="true">Dev</button>
+  <div class="dev-body">
+    <p class="dev-h">Preview as</p>
+    <div class="dev-seg" role="group" aria-label="Audience preview">
+      <button type="button" data-aud="ch">Swiss</button><button type="button" data-aud="us">US</button>
+    </div>
+    <p class="dev-note">Visitors see <b>{% if site.audience == "ch" %}Swiss{% else %}US{% endif %}</b>. <a href="{{ gh }}_config.yml" target="_blank" rel="noopener">Change</a></p>
+    <label class="dev-check"><input type="checkbox" id="dev-todos"> Highlight placeholders</label>
+    <p class="dev-h">Edit on GitHub</p>
+    <ul class="dev-links">
+      <li><a href="{{ gh }}{{ page.path }}" target="_blank" rel="noopener">This page</a></li>
+      <li><a href="{{ gh }}_data/content.yml" target="_blank" rel="noopener">Home banner, About Me, CV subtitle</a></li>
+      <li><a href="{{ gh }}_data/projects.yml" target="_blank" rel="noopener">Project list and featured order</a></li>
+      <li><a href="{{ gh }}_data/images.yml" target="_blank" rel="noopener">Photos</a></li>
+      <li><a href="{{ gh }}cv/cv-ch.tex" target="_blank" rel="noopener">Swiss CV (LaTeX)</a> · <a href="{{ gh }}cv/resume-us.tex" target="_blank" rel="noopener">US resume</a></li>
+    </ul>
+    <p class="dev-note"><a href="?dev=0">Turn off dev mode</a></p>
+  </div>
+</aside>

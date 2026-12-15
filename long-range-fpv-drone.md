@@ -4,10 +4,9 @@ title: Long-Range FPV Drone
 permalink: /long-range-fpv-drone
 redirect_from:
   - /custom-light-weight-drone
-  - /dji-360-modification
 subtitle: "A sub-250 g long-range FPV quad I designed and built for 4K aerial video: nearly 30 minutes of flight and over 1.5 miles of range."
 subtitle_ch: "A sub-250 g long-range FPV quad I designed and built for 4K aerial video: nearly 30 minutes of flight and over 2.4 km of range."
-description: A sub-250 g long-range FPV quad designed and built for 4K aerial video, plus a custom field backpack and 360° aerial photography rig.
+description: A sub-250 g long-range FPV quad designed and built for 4K aerial video, plus a custom field backpack.
 og_image: fpv-gopro
 ---
 
@@ -64,9 +63,4 @@ The shell already fits a fireproof battery box, which left just enough room for 
 {% include figure.html k="fpv-backpack-open" alt="The two 3D-printed backpack inserts with their hinged lids open." caption="The two inserts with their lids open." %}
 </div>
 
-## 360° Aerial Photography
-
-For BV Aerials I combined two camera systems to capture full 360° aerial photos. The top half of each image comes from a standalone 360 camera mounted on the drone, and the bottom half is a set of stitched photos from the drone's own camera. More of these photos are on my [Kuula](https://kuula.co/profile/bvaerials) page.
-
-{% include figure.html k="fpv-360-a" alt="Equirectangular 360° aerial photo stitched from a 360 camera and drone camera images." caption="A full 360° aerial photo: the top half from a standalone 360 camera, the bottom half stitched from the drone's camera." %}
-{% include figure.html k="fpv-360-b" alt="A second equirectangular 360° aerial photo from BV Aerials." %}
+My 360° aerial photography rig for BV Aerials now has its own page: [DJI 360° Modification](./dji-360-modification).

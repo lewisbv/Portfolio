@@ -1,5 +1,5 @@
 {%- assign p = include.p -%}
-<a class="tile reveal" href="{{ p.url | prepend: page.rel }}" data-order="{{ include.i }}" data-date="{{ p.date }}" data-type="{{ p.type }}" data-skills="{{ p.skills | join: '|' }}">
+<a class="tile reveal{% if p.draft %} todo-only{% endif %}" href="{{ p.url | prepend: page.rel }}" data-order="{{ include.i }}" data-date="{{ p.date }}" data-type="{{ p.type }}" data-skills="{{ p.skills | join: '|' }}">
   <div class="ph">
     {%- assign v = site.data.images[p.tile] -%}
     {%- if v and v != "" -%}

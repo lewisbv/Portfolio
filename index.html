@@ -5,15 +5,14 @@ title: Projects
 redirect_from:
   - /projects
   - /projects/
+  - /personal-projects
 og_image: headshot
 ---
 <section class="band hero">
   <div class="wrap">
     <div>
-      <h1>Hi. I'm Lewis, a mechanical engineer, roboticist, drone builder and FPV pilot based in Atlanta.{% if site.audience == "ch" %} I'm relocating to {{ site.relocation_city }} in 2027.{% endif %} Thanks for taking a look at my work.</h1>
-      {%- if site.audience == "ch" %}
-      <p class="where"><span>M.S. Robotics, Georgia Tech, 05/2027</span><span>Available from {% include todo.html t=site.available_from %}</span><span>{{ site.relocation_city }}, Switzerland</span></p>
-      {%- endif %}
+      <h1>{{ site.data.content.home.headline }}</h1>
+      <p class="where">{% for t in site.data.content.home.pills %}<span>{{ t }}</span>{% endfor %}</p>
     </div>
     <div class="hero-photo"><img src="{% include src.html k='headshot' %}" alt="Lewis Busch-Vogel smiling outdoors in a cream sweater" width="560" height="580"></div>
   </div>

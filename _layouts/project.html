@@ -5,10 +5,10 @@ nav: projects
 <section class="band page-hero">
   <div class="wrap">
     <h1>{{ page.title }}</h1>
-    {%- assign sub = page.subtitle -%}
-    {%- if site.audience == "ch" and page.subtitle_ch %}{% assign sub = page.subtitle_ch %}{% endif -%}
-    {%- if site.audience == "us" and page.subtitle_us %}{% assign sub = page.subtitle_us %}{% endif -%}
-    {%- if sub %}<p class="sub">{{ sub }}</p>{% endif %}
+    {%- assign sub_ch = page.subtitle_ch | default: page.subtitle -%}
+    {%- assign sub_us = page.subtitle_us | default: page.subtitle -%}
+    {%- if sub_ch == sub_us %}{% if sub_ch %}<p class="sub">{{ sub_ch }}</p>{% endif %}
+    {%- else %}<p class="sub only-ch">{{ sub_ch }}</p><p class="sub only-us">{{ sub_us }}</p>{% endif %}
     {%- if page.dates %}<p class="sub2">{{ page.dates }}</p>{% endif %}
     {%- assign me = site.data.projects.projects | where: "url", page.permalink | first -%}
     {%- if me %}<div class="chips"><span>{{ me.type }}</span>{% for s in me.skills %}<span>{{ s }}</span>{% endfor %}</div>{% endif %}
@@ -37,7 +37,7 @@ nav: projects
   <div class="grid">
     {%- assign n = 0 -%}
     {%- for p in site.data.projects.projects -%}
-      {%- if p.url != page.permalink and n < 3 -%}
+      {%- if p.url != page.permalink and n < 3 and p.draft != true -%}
         {% include tile.html p=p i=forloop.index %}
         {%- assign n = n | plus: 1 -%}
       {%- endif -%}
