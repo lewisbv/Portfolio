@@ -326,3 +326,4 @@ html.dev .devpanel{display:block;position:fixed;right:16px;bottom:16px;z-index:7
   .more{padding:18px 18px}
   .embed iframe{height:420px}
 }
+.hero .where{display:flex;flex-direction:column;align-items:flex-start;gap:6px}.hero .where span{margin:0}

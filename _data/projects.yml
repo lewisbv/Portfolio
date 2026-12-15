@@ -41,7 +41,7 @@ projects:
     url: /long-range-fpv-drone
     tile: tile-fpv
     type: Personal
-    when: ""
+    when: "2020"
     date: 2020-12-01
     skills: [Drones & Flight, CAD, 3D Printing, Fabrication, Electronics]
 
@@ -83,16 +83,16 @@ projects:
     url: /pegs-and-jokers
     tile: personal-3
     type: Personal
-    when: ""
-    date: 2022-12
+    when: "2023–2026"
+    date: 2026-11
     skills: [Software, 3D Printing, CAD]
 
   - title: DJI 360° Modification
     url: /dji-360-modification
     tile: dji-360-drone
     type: Personal
-    when: ""
-    date: 2019-06   # guess
+    when: "2019"
+    date: 2019-06
     skills: [Drones & Flight, 3D Printing, CAD]
 
   - title: Watch Winder
@@ -108,48 +108,48 @@ projects:
     url: /custom-built-hot-tub
     tile: tile-hottub
     type: Personal
-    when: ""
-    date: 2022-06
+    when: "2023"
+    date: 2023-03
     skills: [Fabrication, Testing & Data]
 
   - title: FPV Field Backpack
     url: /fpv-field-backpack
     tile: fpv-backpack-all
     type: Personal
-    when: ""
-    date: 2021-06   # guess
+    when: "2023"
+    date: 2023-06
     skills: [3D Printing, CAD, Drones & Flight]
 
   - title: Quad Lock Bike Mount
     url: /quad-lock-bike-mount
     tile: tile-personal
     type: Personal
-    when: ""
-    date: 2022-09   # guess
+    when: "2023"
+    date: 2023-05
     skills: [3D Printing, CAD]
 
   - title: Starting Block Optimization
     url: /starting-block-optimization
     tile: tile-startingblock
     type: School
-    when: ""
-    date: 2021-12
+    when: "2023"
+    date: 2023-04
     skills: [Electronics, Embedded & Arduino, Testing & Data]
 
   - title: Two Link Serial Plotter
     url: /two-link-serial-plotter
     tile: tile-plotter
     type: School
-    when: ""
-    date: 2021-05
+    when: "2022"
+    date: 2022-05
     skills: [Controls, Embedded & Arduino, CAD, Fabrication]
 
   - title: Arduino Game
     url: /arduino-game
     tile: tile-arduino
     type: School
-    when: ""
-    date: 2020-12-15
+    when: "2022"
+    date: 2022-12
     skills: [Electronics, Embedded & Arduino, Fabrication, Software]
 
   - title: 3D Printed Hovercraft
