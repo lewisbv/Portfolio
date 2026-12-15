@@ -9,6 +9,7 @@ gallery:
     todo: a photo of the racing drone
     alt: "[Describe the photo]"
 ---
+{% comment %}When finished: remove hidden: true in _data/projects.yml and point the link at the bottom of fpv-field-backpack.md here.{% endcomment %}
 
 ## The Build
 

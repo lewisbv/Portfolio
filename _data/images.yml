@@ -44,6 +44,7 @@ fpv-backpack-all: /assets/img/fpv/fpv-backpack-all.png
 fpv-backpack-open: /assets/img/fpv/fpv-backpack-open.png
 fpv-360-a: /assets/img/fpv/fpv-360-a.jpg
 fpv-360-b: /assets/img/fpv/fpv-360-b.jpg
+dji-360-drone: /assets/img/tiles/dji360.jpg
 
 # Syringe capping
 syringe-1: /assets/img/syringe/syringe-1.jpg

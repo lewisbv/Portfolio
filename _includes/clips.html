@@ -1,18 +1,19 @@
 {%- comment -%}
-  Several clips of one YouTube video, with buttons to switch between them.
-  Usage: {% include clips.html youtube="VIDEO_ID" times="2:12,4:09,3:15" vertical=true caption="..." %}
+  Several YouTube videos in one frame, with a button for each.
+  Usage: {% include clips.html videos="ID1|Title 1;ID2|Title 2;ID3|Title 3" caption="..." %}
+  A start time can follow the ID: "ID1@132|Title" starts at 2:12.
 {%- endcomment -%}
-{%- assign times = include.times | split: "," -%}
+{%- assign vids = include.videos | split: ";" -%}
 <figure class="fig video clips reveal{% if include.class %} {{ include.class }}{% endif %}">
-  {%- for t in times -%}
-  {%- assign mm = t | split: ":" -%}
-  {%- assign secs = mm[0] | times: 60 | plus: mm[1] -%}
+  {%- for v in vids -%}
+  {%- assign f = v | split: "|" -%}
+  {%- assign idt = f[0] | split: "@" -%}
   <div class="frame{% if include.vertical %} vertical{% endif %}{% if forloop.first %} on{% endif %}">
-    <iframe {% if forloop.first %}src{% else %}data-src{% endif %}="https://www.youtube-nocookie.com/embed/{{ include.youtube }}?rel=0&amp;start={{ secs }}" title="{{ include.title | default: 'Flight clip' }} at {{ t }}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
+    <iframe {% if forloop.first %}src{% else %}data-src{% endif %}="https://www.youtube-nocookie.com/embed/{{ idt[0] }}?rel=0{% if idt[1] %}&amp;start={{ idt[1] }}{% endif %}" title="{{ f[1] }}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
   </div>
   {%- endfor %}
-  <div class="clip-nav" role="group" aria-label="Clips">
-    {%- for t in times %}<button type="button"{% if forloop.first %} class="on" aria-pressed="true"{% else %} aria-pressed="false"{% endif %}>{{ t }}</button>{% endfor %}
+  <div class="clip-nav" role="group" aria-label="Videos">
+    {%- for v in vids %}{% assign f = v | split: "|" %}<button type="button"{% if forloop.first %} class="on" aria-pressed="true"{% else %} aria-pressed="false"{% endif %}>{{ f[1] }}</button>{% endfor %}
   </div>
   {%- if include.caption %}<figcaption>{{ include.caption }}</figcaption>{% endif %}
 </figure>

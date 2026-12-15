@@ -12,7 +12,7 @@ og_image: fpv-gopro
 
 <div class="split" markdown="1">
 <div markdown="1">
-{% include clips.html youtube="APK65JjNca0" times="2:12,4:09,3:15" title="Fly Day" caption="Clips from a day of flying. Switch between them with the buttons." %}
+{% include clips.html videos="BperCX1EAvc|Half Moon Bay;8c9w97QRQFo|Telluride;t7BkoBc8nF8|Moab" caption="Flights with this quad. Switch videos with the buttons." %}
 </div>
 <div markdown="1">
 ## Specs

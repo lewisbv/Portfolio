@@ -10,12 +10,13 @@ og_image: about-photo
     <div class="photo"><img src="{% include src.html k='about-photo' %}" alt="Lewis standing on red sandstone rocks in a desert canyon, with snowy mountains behind." width="360" height="579"></div>
     <div>
       <h1>About Me</h1>
-      {{ site.data.content.about.intro | markdownify }}
       <div class="only-ch">
+        {{ site.data.content.about.intro_ch | markdownify }}
         <p>{{ site.data.content.about.looking_ch }}</p>
         <div class="facts">{% for t in site.data.content.about.facts_ch %}<span>{{ t }}</span>{% endfor %}</div>
       </div>
       <div class="only-us">
+        {{ site.data.content.about.intro_us | markdownify }}
         <p>{{ site.data.content.about.looking_us }}</p>
         <div class="facts">{% for t in site.data.content.about.facts_us %}<span>{{ t }}</span>{% endfor %}</div>
       </div>
@@ -36,7 +37,7 @@ og_image: about-photo
     </div>
     <div class="reveal">
       <h3>Other</h3>
-      <ul><li>FAA Part 107 commercial drone pilot since age 16</li><li>Founded BV Aerials, a drone imaging business (2017–2023)</li><li>GD&amp;T, FEA and design for manufacturing</li><li>Work in ISO 9001 / FDA-regulated production</li>{% if site.audience == "ch" %}<li>Languages: {{ site.languages }}</li>{% endif %}</ul>
+      <ul><li>FAA Part 107 commercial drone pilot since age 16</li><li>Founded BV Aerials, a drone imaging business (2017–2023)</li><li>GD&amp;T, FEA and design for manufacturing</li><li>Work in ISO 9001 / FDA-regulated production</li><li>Languages: {{ site.data.content.about.languages }}</li></ul>
     </div>
   </div>
 </section>
