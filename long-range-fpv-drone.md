@@ -10,14 +10,11 @@ description: A 247 g long-range FPV quad designed and built for 4K aerial video.
 og_image: fpv-gopro
 ---
 
-<div class="split" markdown="1">
-<div markdown="1">
 {% include clips.html videos="BperCX1EAvc|Half Moon Bay;8c9w97QRQFo|Telluride;t7BkoBc8nF8|Moab" caption="Flights with this quad. Switch videos with the buttons." %}
-</div>
-<div markdown="1">
+
 ## Specs
 
-<div class="specs reveal" markdown="0"><dl>
+<div class="specs wide reveal" markdown="0"><dl>
   <dt>Frame</dt><dd>Modified Micro Long Range design, CNC-milled carbon fiber</dd>
   <dt>All-up weight</dt><dd>247 g</dd>
   <dt>Props</dt><dd>4 in bi-blade</dd>
@@ -28,8 +25,6 @@ og_image: fpv-gopro
   <dt>Flight time</dt><dd>20 minutes</dd>
   <dt>Range</dt><dd>Over {% include u.html ch="2.4 km (1.5 miles)" us="1.5 miles" %}</dd>
 </dl></div>
-</div>
-</div>
 
 <div class="gallery inset">
 {% include figure.html k="fpv-1" alt="The finished long-range quad with its carbon fiber frame and stripped GoPro." %}
