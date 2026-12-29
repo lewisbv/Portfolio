@@ -21,7 +21,6 @@ tile-fpv: /assets/img/tiles/fpv.jpg
 tile-hovercraft: /assets/img/tiles/hovercraft.jpg
 tile-battlebot: /assets/img/tiles/battlebot.jpg
 tile-dji360: /assets/img/tiles/dji360.jpg
-tile-joby: ""   # add an approved Joby photo, e.g. /assets/img/joby/tile.jpg
 
 # Capstone
 capstone-hero: /assets/img/capstone/capstone-hero.jpg
