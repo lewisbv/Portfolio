@@ -20,6 +20,7 @@ tile-arduino: /assets/img/tiles/arduino.jpg
 tile-fpv: /assets/img/tiles/fpv.jpg
 tile-hovercraft: /assets/img/tiles/hovercraft.jpg
 tile-battlebot: /assets/img/tiles/battlebot.jpg
+tile-pegs: /assets/img/tiles/pegs.jpg
 tile-dji360: /assets/img/tiles/dji360.jpg
 
 # Capstone
