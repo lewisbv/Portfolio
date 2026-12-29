@@ -48,11 +48,12 @@ fpv-360-b: /assets/img/fpv/fpv-360-b.jpg
 dji-360-drone: /assets/img/tiles/dji360.jpg
 
 # Lua Radio Screens (captured in the simulator)
-lua-dials: /assets/img/lua-screens/dials.png
+lua-dials: /assets/img/lua-screens/dials.gif
+lua-dials-still: /assets/img/lua-screens/dials.png
 lua-dquad: /assets/img/lua-screens/dquad-arm.gif
-lua-donk: /assets/img/lua-screens/donk.png
-lua-tdonk: /assets/img/lua-screens/tdonk.png
-lua-tquad: /assets/img/lua-screens/tquad.png
+lua-donk: /assets/img/lua-screens/donk.gif
+lua-tdonk: /assets/img/lua-screens/tdonk.gif
+lua-tquad: /assets/img/lua-screens/tquad.gif
 lua-simulator: /assets/img/lua-screens/simulator.png
 
 # Syringe capping
