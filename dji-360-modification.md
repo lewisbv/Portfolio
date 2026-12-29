@@ -29,7 +29,7 @@ Cameras on drones point at the horizon. The gimbal can tilt down, but the drone 
 
 The mounting plate was the most important part. The camera screws onto a standard 1/4 in tripod thread, so the drone needed a matching screw on top of its fuselage. The mount had to be stiff and grippy enough for wind and aggressive flying, but also removable so the drone could go back to normal use.
 
-The first prototype used about half a dozen spare parts and was soft and bulky. The final design is a GoPro adhesive mount on a custom layered base: the grey adhesive layer channelled for a cable tie, a thin sheet of white polycarbonate for a hard sleeve, and black synthetic rubber on top for grip. Before flying the camera, I tested the mount with dummy weights, including a water-filled housing, then flew low-altitude tests to check that the extra weight and drag didn't hurt handling.
+The first prototype used about half a dozen spare parts. It was bulky, and its base wasn't soft or grippy enough. The final design is a GoPro adhesive mount on a custom layered base: the grey adhesive layer channelled for a cable tie, a thin sheet of white polycarbonate for a hard sleeve, and black synthetic rubber on top for grip. Before flying the camera, I tested the mount with dummy weights, including a water-filled housing, then flew low-altitude tests to check that the extra weight and drag didn't hurt handling.
 
 ## Stitching the Images
 

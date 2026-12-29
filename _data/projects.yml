@@ -57,8 +57,8 @@ projects:
     url: /automatic-syringe-capping-machine
     tile: tile-syringe
     type: School
-    when: 2023
-    date: 2023-04
+    when: 2022
+    date: 2022-12
     skills: [Electronics, Embedded & Arduino, CAD, Fabrication, Manufacturing]
 
   - title: Racing Drone
@@ -76,7 +76,7 @@ projects:
     type: Personal
     when: "2023–2026"
     date: 2026-11
-    skills: [Software, 3D Printing, CAD]
+    skills: [Software]
 
   - title: DJI 360° Modification
     url: /dji-360-modification
@@ -123,8 +123,8 @@ projects:
     url: /starting-block-optimization
     tile: tile-startingblock
     type: School
-    when: "2023"
-    date: 2023-04
+    when: "2022"
+    date: 2022-04
     skills: [Electronics, Embedded & Arduino, Testing & Data]
 
   - title: Two Link Serial Plotter

@@ -5,14 +5,14 @@ permalink: /starting-block-optimization
 subtitle: Completed for ME 070 Instruments and Experiments, a team of 8 engineers sought to optimize the angle of a starting block to maximize a sprinter's acceleration
 gallery:
   - k: block-1
-    alt: A sprinter in the starting blocks with an IMU strapped to their back.
+    alt: "Diagram of a sprinter leaving the blocks, with the force from the block passing through the center of mass."
   - k: block-2
-    alt: The adjustable starting block test setup.
+    alt: The Arduino and battery being packed into the pouch strapped to a runner's back.
   - k: block-3
-    alt: Test data from the starting block experiment.
+    alt: A sprinter set in the starting blocks on the Tufts outdoor track.
 stats:
   - big: 45°
-    small: the starting block angle that gave the highest acceleration
+    small: the block angle with the highest average acceleration of the three we tested
   - big: 10 m trials
     small: torso angle and acceleration streamed live over WiFi to LabVIEW
   - big: 8 engineers
@@ -20,9 +20,9 @@ stats:
 ---
 
 <div class="prose-center center reveal" markdown="1">
-This project was a semester long investigation based on the hypothesis that angling the starting block such that the normal force vector passed through the sprinter's center of mass would result in the highest acceleration.
+This project was a semester-long investigation based on the hypothesis that angling the starting block such that the normal force vector passed through the sprinter's center of mass would result in the highest acceleration.
 
-Using an Arduino and IMU strapped to the sprinter's back, LabVIEW code to analyze the data in real-time, and MATLAB to conduct further analysis, it was determined that 45° was the optimal starting angle.
+Four sprinters from the Tufts women's track team ran starts at 45°, 52.5° and 75° with an Arduino and IMU strapped to their backs. We watched the data live in LabVIEW and analyzed it in MATLAB. The 45° angle gave the highest average acceleration and was significantly better than 52.5°, but its lead over 75° was too small to be statistically significant.
 </div>
 
 ## How we made it

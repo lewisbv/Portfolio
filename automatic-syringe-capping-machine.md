@@ -15,7 +15,7 @@ stats:
 
 <div class="gallery">
 {% include figure.html k="syringe-1" alt="The automatic syringe capping machine built from aluminum extrusion, with a cap hopper and laser-cut acrylic parts." %}
-{% include figure.html k="syringe-2" alt="Close-up of the capping mechanism and syringe locking fixture." %}
+{% include figure.html k="syringe-2" alt="The machine from above, with the cap hopper on the right and the capping mechanism on the left." %}
 {% include video.html youtube="MAb5qZI3mT8" caption="The complete process of capping a syringe with our machine." %}
 </div>
 
@@ -37,7 +37,7 @@ As the electronics lead of this project, I managed the wiring of all the electro
 <div class="more reveal" markdown="1">
 ## More Information
 
-Please feel free to explore the full report for this project for a thorough explanation of the subsystems, motivations, challenges and more.
+Please feel free to explore the full report for this project for a thorough explanation of the subsystems, motivations, challenges and more. If it is slow to load here, [open the report on Google Drive](https://drive.google.com/file/d/1nr1nShCTw1faIdANYAl4X7QbInyDVrDV/view).
 
 <div class="embed"><iframe src="https://drive.google.com/file/d/1nr1nShCTw1faIdANYAl4X7QbInyDVrDV/preview" title="Senior design report" loading="lazy"></iframe></div>
 </div>
