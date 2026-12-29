@@ -57,7 +57,7 @@ I chose markers over markerless pose estimation because a marker is a well-defin
 
 ### Error model: what limits accuracy
 
-I wrote a Monte Carlo simulation of multi-drone marker triangulation to find where the error comes from. Drone attitude error dominates: one degree of it yields about 9 cm of marker error, and raw drone poses give 3–9 cm overall. Pixel noise in marker detection adds only about 1 mm.
+I used a Monte Carlo simulation of multi-drone marker triangulation to find where the error comes from. An AI assistant wrote its code. Drone attitude error dominates: one degree of it yields about 9 cm of marker error, and raw drone poses give 3–9 cm overall. Pixel noise in marker detection adds only about 1 mm.
 
 That result shaped the design. The estimator will solve for drone poses and marker positions together, and indoors, fixed reference markers on the walls will anchor the drone poses. In simulation that brings marker error down to about 2–6 mm. With the measured pixel noise, it stays flat at about 1.8 mm across the 0–1.5° of attitude error I tested. The same model showed that a 0.1° flex in the camera mount at 4 m causes about 9 mm of error, which will guide where the IR camera mounts on the drone.
 
