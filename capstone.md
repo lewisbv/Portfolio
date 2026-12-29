@@ -16,7 +16,7 @@ og_image: capstone-hero
 <div markdown="1">
 ## Overview
 
-In the LUNAR Lab I work on an open-source multi-drone system for decentralized autonomous exploration: four 7-inch quadcopters that localize with onboard visual-inertial odometry, build maps, and coordinate over LoRa and WiFi. I lead the hardware and electronics for the fleet and wrote the software that lets PX4 fly on vision instead of GPS.
+In the LUNAR Lab I work on an open-source multi-drone system for decentralized autonomous exploration: four 7-inch quadcopters that localize with onboard visual-inertial odometry, build maps, and coordinate over LoRa and WiFi. I lead the hardware and electronics for the fleet and set up and tested the software that lets PX4 fly on vision instead of GPS.
 
 My M.S. capstone uses the same fleet for a new job: motion capture that follows the subject. Instead of fixed cameras in a lab, IR cameras on three to four drones will track reflective or LED markers, so we can get ground truth for experiments like a Unitree G1 humanoid walking outside the mocap room. In spring 2027 I plan to check the results indoors against a Vicon system. A journal paper on the fleet, co-authored with the lab, is in preparation.
 </div>
@@ -34,7 +34,7 @@ My M.S. capstone uses the same fleet for a new job: motion capture that follows 
 
 Each drone carries a Jetson Orin NX, an Intel RealSense D435i, a Cube Orange+ flight controller running PX4, and a LoRa radio. A downward rangefinder can be added as an option, but flight doesn't need it. The fleet architecture, mapping, and LoRa link are led by PhD student Sandilya Garimella. My contributions:
 
-- **Vision-based flight.** I wrote the ROS 2 bridge that feeds NVIDIA cuVSLAM pose estimates into PX4's EKF2. This lets the drones hold position on vision alone, indoors and outdoors, with no GPS.
+- **Vision-based flight.** I integrated and tested the ROS 2 bridge that feeds NVIDIA cuVSLAM pose estimates into PX4's EKF2. An AI assistant wrote its code. The bridge lets the drones hold position on vision alone, indoors and outdoors, with no GPS.
 - **Flight mode logic.** The pilot arms manually, the drone switches to offboard control automatically once it has a position lock, and takeoff and landing are autonomous.
 - **Hot-swap battery loom.** A parallel battery harness lets us swap packs between flights without rebooting the Jetson, so the autonomy stack keeps running.
 - **Hardware and integration.** I designed, 3D printed, and repaired camera mounts, landing gear, and structures across the fleet, and I debug wiring and integration across the Jetson, PX4, RealSense, and LoRa subsystems.
@@ -57,7 +57,7 @@ I chose markers over markerless pose estimation because a marker is a well-defin
 
 ### Error model: what limits accuracy
 
-I wrote a Monte Carlo simulation of multi-drone marker triangulation to find where the error comes from. Drone attitude error dominates: one degree of it yields about 9 cm of marker error, and raw drone poses give 3–9 cm overall. Pixel noise in marker detection adds only about 1 mm.
+I used a Monte Carlo simulation of multi-drone marker triangulation to find where the error comes from. An AI assistant wrote its code. Drone attitude error dominates: one degree of it yields about 9 cm of marker error, and raw drone poses give 3–9 cm overall. Pixel noise in marker detection adds only about 1 mm.
 
 That result shaped the design. The estimator will solve for drone poses and marker positions together, and indoors, fixed reference markers on the walls will anchor the drone poses. In simulation that brings marker error down to about 2–6 mm. With the measured pixel noise, it stays flat at about 1.8 mm across the 0–1.5° of attitude error I tested. The same model showed that a 0.1° flex in the camera mount at 4 m causes about 9 mm of error, which will guide where the IR camera mounts on the drone.
 

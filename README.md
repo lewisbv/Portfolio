@@ -57,7 +57,7 @@ The PDFs on the site are built from LaTeX, so nobody has to export or upload the
 
 ### Swiss / US switch
 
-`audience: ch` (now) shows: work permit and languages on About Me, metric units first, "CV" in the menu and the Swiss CV PDF. `audience: us` shows the US wording, miles, "Resume" and the US resume PDF. Both versions are always in the page and CSS shows one, so the dev panel can preview either. Bits that differ are written as `{% include u.html ch="…" us="…" %}`, as `_ch` / `_us` keys in `_data/content.yml`, or as `subtitle_ch` / `subtitle_us` on a project page.
+`audience: ch` (now) shows: languages on About Me, metric units first, "CV" in the menu and the Swiss CV PDF. `audience: us` shows the US wording, miles, "Resume" and the US resume PDF. Both versions are always in the page and CSS shows one, so the dev panel can preview either. Bits that differ are written as `{% include u.html ch="…" us="…" %}`, as `_ch` / `_us` keys in `_data/content.yml`, or as `subtitle_ch` / `subtitle_us` on a project page.
 
 ### Adding a project
 
