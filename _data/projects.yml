@@ -45,15 +45,6 @@ projects:
     date: 2020-12-01
     skills: [Drones & Flight, CAD, 3D Printing, Fabrication, Electronics]
 
-  - title: Joby Battery Module Manufacturing
-    url: /joby
-    tile: tile-joby
-    type: Work
-    when: 2026
-    date: 2026-05
-    hidden: true   # dropped from the portfolio for now (page still exists at /joby)
-    skills: [Manufacturing, Testing & Data, Electronics, Software]
-
   - title: ROS2 Autonomous Navigation
     url: /ros2-autonomous-navigation
     tile: tile-ros2
