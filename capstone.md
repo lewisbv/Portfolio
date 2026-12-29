@@ -16,7 +16,7 @@ og_image: capstone-hero
 <div markdown="1">
 ## Overview
 
-In the LUNAR Lab I work on an open-source multi-drone system for decentralized autonomous exploration: four 7-inch quadcopters that localize with onboard visual-inertial odometry, build maps, and coordinate over LoRa and WiFi. I lead the hardware and electronics for the fleet and wrote the software that lets PX4 fly on vision instead of GPS.
+In the LUNAR Lab I work on an open-source multi-drone system for decentralized autonomous exploration: four 7-inch quadcopters that localize with onboard visual-inertial odometry, build maps, and coordinate over LoRa and WiFi. I lead the hardware and electronics for the fleet and set up and tested the software that lets PX4 fly on vision instead of GPS.
 
 My M.S. capstone uses the same fleet for a new job: motion capture that follows the subject. Instead of fixed cameras in a lab, IR cameras on three to four drones will track reflective or LED markers, so we can get ground truth for experiments like a Unitree G1 humanoid walking outside the mocap room. In spring 2027 I plan to check the results indoors against a Vicon system. A journal paper on the fleet, co-authored with the lab, is in preparation.
 </div>
