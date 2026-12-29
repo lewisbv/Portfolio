@@ -61,22 +61,13 @@ projects:
     date: 2022-12
     skills: [Electronics, Embedded & Arduino, CAD, Fabrication, Manufacturing]
 
-  - title: Racing Drone
-    url: /racing-drone
-    tile: racing-hero
+  - title: Custom-Built Hot Tub
+    url: /custom-built-hot-tub
+    tile: tile-hottub
     type: Personal
-    when: ""
-    date: 2021-06   # guess
-    hidden: true   # unhide when the page is finished
-    skills: [Drones & Flight, Electronics, Software]
-
-  - title: Pegs & Jokers
-    url: /pegs-and-jokers
-    tile: personal-3
-    type: Personal
-    when: "2023–2026"
-    date: 2026-11
-    skills: [Software]
+    when: "2023"
+    date: 2023-03
+    skills: [Fabrication, Testing & Data]
 
   - title: DJI 360° Modification
     url: /dji-360-modification
@@ -86,30 +77,13 @@ projects:
     date: 2019-06
     skills: [Drones & Flight, 3D Printing, CAD]
 
-  - title: Watch Winder
-    url: /watch-winder
-    tile: winder-hero
+  - title: Pegs & Jokers
+    url: /pegs-and-jokers
+    tile: personal-3
     type: Personal
-    when: In progress
-    date: 2026-12
-    hidden: true   # unhide when the page is finished
-    skills: [CAD, 3D Printing, Electronics, Embedded & Arduino]
-
-  - title: Custom-Built Hot Tub
-    url: /custom-built-hot-tub
-    tile: tile-hottub
-    type: Personal
-    when: "2023"
-    date: 2023-03
-    skills: [Fabrication, Testing & Data]
-
-  - title: FPV Field Backpack
-    url: /fpv-field-backpack
-    tile: fpv-backpack-all
-    type: Personal
-    when: "2023"
-    date: 2023-06
-    skills: [3D Printing, CAD, Drones & Flight]
+    when: "2023–2026"
+    date: 2026-11
+    skills: [Software]
 
   - title: Quad Lock Bike Mount
     url: /quad-lock-bike-mount
@@ -127,13 +101,13 @@ projects:
     date: 2022-04
     skills: [Electronics, Embedded & Arduino, Testing & Data]
 
-  - title: Two Link Serial Plotter
-    url: /two-link-serial-plotter
-    tile: tile-plotter
-    type: School
-    when: "2022"
-    date: 2022-05
-    skills: [Controls, Embedded & Arduino, CAD, Fabrication]
+  - title: 3D Printed Hovercraft
+    url: /3d-printed-hovercraft
+    tile: tile-hovercraft
+    type: Personal
+    when: 2020
+    date: 2020-11-26
+    skills: [Drones & Flight, CAD, 3D Printing]
 
   - title: Arduino Game
     url: /arduino-game
@@ -143,13 +117,13 @@ projects:
     date: 2022-12
     skills: [Electronics, Embedded & Arduino, Fabrication, Software]
 
-  - title: 3D Printed Hovercraft
-    url: /3d-printed-hovercraft
-    tile: tile-hovercraft
-    type: Personal
-    when: 2020
-    date: 2020-11-26
-    skills: [Drones & Flight, CAD, 3D Printing]
+  - title: Two Link Serial Plotter
+    url: /two-link-serial-plotter
+    tile: tile-plotter
+    type: School
+    when: "2022"
+    date: 2022-05
+    skills: [Controls, Embedded & Arduino, CAD, Fabrication]
 
   - title: Battle Bot
     url: /battle-bot
@@ -158,3 +132,29 @@ projects:
     when: 2020
     date: 2020-10
     skills: [Electronics, Fabrication, CAD]
+
+  - title: FPV Field Backpack
+    url: /fpv-field-backpack
+    tile: fpv-backpack-all
+    type: Personal
+    when: "2023"
+    date: 2023-06
+    skills: [3D Printing, CAD, Drones & Flight]
+
+  - title: Racing Drone
+    url: /racing-drone
+    tile: racing-hero
+    type: Personal
+    when: ""
+    date: 2021-06   # guess
+    hidden: true   # unhide when the page is finished
+    skills: [Drones & Flight, Electronics, Software]
+
+  - title: Watch Winder
+    url: /watch-winder
+    tile: winder-hero
+    type: Personal
+    when: In progress
+    date: 2026-12
+    hidden: true   # unhide when the page is finished
+    skills: [CAD, 3D Printing, Electronics, Embedded & Arduino]
