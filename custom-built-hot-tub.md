@@ -10,7 +10,7 @@ gallery:
     alt: Friends in and around the lit hot tub at its reveal.
   - k: hottub-3
     alt: The hot tub lit blue by its LEDs at night.
-gallery_caption: After weeks of planning and ~60 hours of construction, the hot tub was ready and functional for its grand reveal shown in the images above.
+gallery_caption: After weeks of planning and ~60 hours of construction, the hot tub was ready for its grand reveal, shown above.
 lede: "A six-person hot tub built from two IBC tanks and nine pallets, with a propane heater, a 12 V pump and manifolds to move water between the tubs."
 stats:
   - big: 6 people
@@ -25,10 +25,12 @@ stats:
 
 <div class="split" markdown="1">
 <div markdown="1">
-This project was made possible with the help of [Thomas Wiesenberg](https://www.linkedin.com/in/tom-wiesenberg-4767981b2/), [Kelly MacDonald](https://www.linkedin.com/in/kelly--macdonald/), [Maddie Albert](https://www.linkedin.com/in/maddiealbert12/), and Evan Goler. The team created a hot tub using two intermediate bulk containers (IBCs) and nine pallets. The design allowed for six people to sit inside the hot tub comfortably, with extra seating around the outer walls. Plumbing and heating posed major challenges, but the team overcame them by using a propane heater, 12 V water pump, and manifolds to divert the water between tubs. The final construction of the tub utilized a skin layer of scrap wood and LEDs installed on the outside of the IBCs for a polished look. I also learned a lot about managing a team and raising money for a project.
+I built this with [Thomas Wiesenberg](https://www.linkedin.com/in/tom-wiesenberg-4767981b2/), [Kelly MacDonald](https://www.linkedin.com/in/kelly--macdonald/), [Maddie Albert](https://www.linkedin.com/in/maddiealbert12/), and Evan Goler. The tub is made from two intermediate bulk containers (IBCs) and nine pallets. It seats six people comfortably, with extra seating around the outer walls.
+
+Plumbing and heating were the hardest parts. We used a propane heater, a 12 V water pump, and manifolds that move water between the two tubs. Scrap wood cladding and LEDs cover the outside of the IBCs.
 </div>
 <div markdown="1">
-{% include video.html youtube="xgpuJIGfhOU" caption="This 4 minute video describes the process and thinking of how we designed and built the hot tub." %}
+{% include video.html youtube="xgpuJIGfhOU" caption="How we designed and built the hot tub (4 minutes)." %}
 </div>
 </div>
 

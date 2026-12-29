@@ -214,7 +214,7 @@ select.pill{font:inherit;font-size:.92rem;border:1px solid var(--line);border-ra
 .facts{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 0}
 .facts span{background:rgba(255,255,255,.14);border-radius:999px;padding:4px 12px;font-size:.92rem}
 @media (max-width:760px){.about .wrap{grid-template-columns:1fr}.about .photo{max-width:300px}}
-.skills-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:10px}
+.skills-cols{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:10px}
 .skills-cols div{background:var(--grey);border-radius:var(--radius);padding:20px 24px}
 .skills-cols h3{color:var(--blue);margin:0 0 .4em;font-size:1.35rem}
 .skills-cols ul{list-style:none;padding:0;margin:0}

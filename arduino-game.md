@@ -42,7 +42,7 @@ The game is built from laser-cut acrylic plates for the body, an Arduino Uno, a 
 <div class="more reveal" markdown="1">
 ## More Information
 
-Please feel free to explore the files used to create the custom PCBs and custom stepper motor driver code.
+Here are the files for the custom PCBs and the stepper motor driver code.
 
 <div class="embed"><iframe src="https://drive.google.com/embeddedfolderview?id=1pxLAHPOEoOHi_Dlb6xSniD8JGCAcyPh_#list" title="PCB and motor driver files" loading="lazy" style="height:360px"></iframe></div>
 </div>

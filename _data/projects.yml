@@ -33,7 +33,7 @@ projects:
     url: /capstone
     tile: tile-capstone
     type: Research
-    when: 2026
+    when: "2026–present"
     date: 2026-01
     skills: [Drones & Flight, Autonomy & ROS 2, Computer Vision, Electronics, CAD, 3D Printing, Testing & Data, Software]
 
@@ -45,7 +45,7 @@ projects:
     date: 2020-12-01
     skills: [Drones & Flight, CAD, 3D Printing, Fabrication, Electronics]
 
-  - title: ROS2 Autonomous Navigation
+  - title: ROS 2 Autonomous Navigation
     url: /ros2-autonomous-navigation
     tile: tile-ros2
     type: School
@@ -125,7 +125,7 @@ projects:
     date: 2022-12
     skills: [Electronics, Embedded & Arduino, Fabrication, Software]
 
-  - title: Two Link Serial Plotter
+  - title: Two-Link Serial Plotter
     url: /two-link-serial-plotter
     tile: tile-plotter
     type: School
