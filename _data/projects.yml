@@ -53,6 +53,14 @@ projects:
     date: 2025-09
     skills: [Autonomy & ROS 2, Computer Vision, Controls, Software]
 
+  - title: Lua Radio Screens
+    url: /lua-radio-screens
+    tile: tile-lua
+    type: Personal
+    when: "2026"
+    date: 2026-10
+    skills: [Drones & Flight, Electronics, Software]
+
   - title: Automatic Syringe Capping Machine
     url: /automatic-syringe-capping-machine
     tile: tile-syringe

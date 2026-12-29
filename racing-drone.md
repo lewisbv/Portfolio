@@ -4,7 +4,7 @@ title: Racing Drone
 sitemap: false
 published: false   # not built until the page is finished; delete this line to publish
 permalink: /racing-drone
-subtitle: "[One line: the racing quad you built and the custom radio telemetry and VTX control you wrote for it.]"
+subtitle: "[One line: the racing quad you built.]"
 gallery:
   - k: racing-hero
     todo: a photo of the racing drone
@@ -21,16 +21,4 @@ gallery:
 {% include figure.html k="racing-build-2" todo="the finished quad" alt="[Describe the photo]" caption="[Caption]" %}
 </div>
 
-## Custom Telemetry Lua Scripts
-
-{% include todo.html t="[What the EdgeTX/OpenTX Lua scripts show on the radio screen, which telemetry they read, and why the stock screens weren't enough.]" %}
-
-## VTX Channels on the Radio's Pots
-
-{% include todo.html t="[How turning a pot on the radio changes the video transmitter's channel or power, how that reaches the VTX (SmartAudio/Tramp through the flight controller?), and why it helps at races.]" %}
-
-{% include figure.html k="racing-radio" todo="the radio screen running your telemetry script" alt="[Describe the photo]" caption="[Caption]" class="narrow" %}
-
-## Code
-
-{% include todo.html t="[Link to the scripts on GitHub.]" %}
+The radio screens and the knobs that set the video channel and power have their own page: [Lua Radio Screens](./lua-radio-screens).
