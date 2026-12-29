@@ -34,7 +34,7 @@ My M.S. capstone uses the same fleet for a new job: motion capture that follows 
 
 Each drone carries a Jetson Orin NX, an Intel RealSense D435i, a Cube Orange+ flight controller running PX4, and a LoRa radio. A downward rangefinder can be added as an option, but flight doesn't need it. The fleet architecture, mapping, and LoRa link are led by PhD student Sandilya Garimella. My contributions:
 
-- **Vision-based flight.** I wrote the ROS 2 bridge that feeds NVIDIA cuVSLAM pose estimates into PX4's EKF2. This lets the drones hold position on vision alone, indoors and outdoors, with no GPS.
+- **Vision-based flight.** I integrated and tested the ROS 2 bridge that feeds NVIDIA cuVSLAM pose estimates into PX4's EKF2. An AI assistant wrote its code. The bridge lets the drones hold position on vision alone, indoors and outdoors, with no GPS.
 - **Flight mode logic.** The pilot arms manually, the drone switches to offboard control automatically once it has a position lock, and takeoff and landing are autonomous.
 - **Hot-swap battery loom.** A parallel battery harness lets us swap packs between flights without rebooting the Jetson, so the autonomy stack keeps running.
 - **Hardware and integration.** I designed, 3D printed, and repaired camera mounts, landing gear, and structures across the fleet, and I debug wiring and integration across the Jetson, PX4, RealSense, and LoRa subsystems.
