@@ -2,7 +2,7 @@
 layout: project
 title: Starting Block Optimization
 permalink: /starting-block-optimization
-subtitle: Completed for ME 070 Instruments and Experiments, a team of 8 engineers sought to optimize the angle of a starting block to maximize a sprinter's acceleration
+subtitle: "A team of 8 engineers tested which starting block angle gives a sprinter the most acceleration, for ME 070 Instruments and Experiments"
 gallery:
   - k: block-1
     alt: "Diagram of a sprinter leaving the blocks, with the force from the block passing through the center of mass."
@@ -20,7 +20,7 @@ stats:
 ---
 
 <div class="prose-center center reveal" markdown="1">
-This project was a semester-long investigation based on the hypothesis that angling the starting block such that the normal force vector passed through the sprinter's center of mass would result in the highest acceleration.
+We spent a semester testing one hypothesis: a sprinter accelerates fastest when the block is angled so that its push passes through their center of mass.
 
 Four sprinters from the Tufts women's track team ran starts at 45°, 52.5° and 75° with an Arduino and IMU strapped to their backs. We watched the data live in LabVIEW and analyzed it in MATLAB. The 45° angle gave the highest average acceleration and was significantly better than 52.5°, but its lead over 75° was too small to be statistically significant.
 </div>
@@ -29,7 +29,11 @@ Four sprinters from the Tufts women's track team ran starts at 45°, 52.5° and 
 
 <div class="split" markdown="1">
 <div markdown="1">
-This project was made possible with the help of [Maddie Albert](https://www.linkedin.com/in/maddiealbert12/), Jonah D’Alessandro, Jaclyn Domenech, Omar El-Zayat, Jeremy Newman, Annika Schaad, and Andrew Skrzypczak. Each test trial was conducted over a 10 meter distance while recording the angle of the sprinter's torso relative to the ground via a calibrated starting position. Data collection was communicated via WiFi using code written by Felix Huang to a laptop running LabVIEW. A model of the sprinter was computed using the calculated chest angle and linear acceleration, which was ultimately visualized by a two link skeleton with a chest angle that changes relative to the ground. After cleaning up the data and passing it through a paired t-test via MATLAB we were able to determine our results. Please review the full report attached below for the detailed analysis.
+I worked on this with [Maddie Albert](https://www.linkedin.com/in/maddiealbert12/), Jonah D’Alessandro, Jaclyn Domenech, Omar El-Zayat, Jeremy Newman, Annika Schaad, and Andrew Skrzypczak.
+
+Each trial was a 10 m start. We recorded the angle of the sprinter's torso relative to the ground, calibrated from their starting position, and sent the data over WiFi to a laptop running LabVIEW, using code written by Felix Huang. LabVIEW showed the sprinter as a two-link skeleton whose chest angle moved with the data.
+
+We cleaned up the data and compared the angles with paired t-tests in MATLAB. The full report below has the detailed analysis.
 </div>
 <div markdown="1">
 {% include figure.html k="block-electronics" alt="The Arduino, IMU and wireless electronics used in the experiment." caption="The electronics used in the experiment" %}
@@ -37,6 +41,6 @@ This project was made possible with the help of [Maddie Albert](https://www.link
 </div>
 
 <div class="figs-2">
-<figure class="fig reveal"><div class="embed"><iframe src="https://docs.google.com/presentation/d/1NzbMh6hirk3zhY7or5DtepdGDRhD49I_YCg6IJQ3O2M/embed" title="Final presentation" loading="lazy" style="height:380px"></iframe></div><figcaption>The project final presentation given at the end of the class</figcaption></figure>
+<figure class="fig reveal"><div class="embed"><iframe src="https://docs.google.com/presentation/d/1NzbMh6hirk3zhY7or5DtepdGDRhD49I_YCg6IJQ3O2M/embed" title="Final presentation" loading="lazy" style="height:380px"></iframe></div><figcaption>Our final presentation</figcaption></figure>
 <figure class="fig reveal"><div class="embed"><iframe src="https://docs.google.com/document/d/1dEtU8oSa0tU3K9jmpDhLG35qfyb6vkw_UBhzzS1q5TY/preview" title="Full report" loading="lazy" style="height:380px"></iframe></div><figcaption>The full report</figcaption></figure>
 </div>

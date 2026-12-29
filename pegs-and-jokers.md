@@ -53,7 +53,7 @@ After many months of debugging, iterating, and user testing, working versions of
 
 ### Challenges
 
-Integrating spreadsheet functions with JavaScript commands was a challenge in both code and communication, as Ryo led the spreadsheet efforts and I led the JavaScript efforts. In order to reduce latency, we decided to let Google Sheets do as many calculations as possible.
+Integrating spreadsheet functions with JavaScript commands was a challenge in both code and communication, as Ryo led the spreadsheet efforts and I led the JavaScript efforts. To reduce latency, we decided to let Google Sheets do as many calculations as possible.
 
 This integration meant my automation code had to work with Ryo's outputs, the display interface, and the user input and output stream. In its current form, Pegs & Jokers runs reliably through 250+ turns at its peak of 8 players with minimal latency.
 </div>

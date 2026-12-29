@@ -2,7 +2,7 @@
 layout: project
 title: 3D Printed Hovercraft
 permalink: /3d-printed-hovercraft
-subtitle: This 2-part print utilizes a small drone and thrust redirection in order to create a micro-scale hovercraft
+subtitle: This 2-part print utilizes a small drone and thrust redirection to create a micro-scale hovercraft
 gallery:
   - k: hover-1
     alt: The 3D printed micro hovercraft.

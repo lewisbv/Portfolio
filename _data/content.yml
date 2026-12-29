@@ -13,11 +13,11 @@ home:
 about:
   # The About Me text has a Swiss and a US version. Preview either with the dev panel (?dev).
   intro_ch: |
-    I'm Lewis Busch-Vogel, a mechanical engineer working on drones and robotics. I started with hobby RC, which turned into building FPV and racing drones, a 360° aerial camera rig, and my own aerial imaging business, BV Aerials, which I ran from 2017 to 2023.
+    I'm Lewis Busch-Vogel, a mechanical engineer working on drones and robotics. I started with hobby RC, which turned into building FPV and racing drones, a 360° aerial camera rig, and my own aerial imaging business, BV Aerials, which I ran from 2017 to 2023. I've held an FAA Part 107 commercial drone license since I was 16.
 
-    I studied mechanical engineering with a minor in computer science at Tufts University, then worked for nearly two years as a manufacturing engineer at Pulpdent, designing automated filling and packaging equipment in an ISO 9001 and FDA-regulated plant. In summer 2026 I interned on the battery module manufacturing team at Joby Aviation.
+    I studied mechanical engineering with a minor in computer science at Tufts University and spent a summer at American Robotics, testing motors and propellers for autonomous drones. I then worked for nearly two years as a manufacturing engineer at Pulpdent, designing automated filling and packaging equipment in an ISO 9001 and FDA-regulated plant. In summer 2026 I interned on the battery module manufacturing team at Joby Aviation.
 
-    I'm now finishing an M.S. in Robotics at Georgia Tech's School of Aerospace Engineering, graduating in May 2027. In Prof. Lu Gan's LUNAR Lab I lead the hardware and electronics for a four-drone fleet that flies without GPS, and my [capstone](./capstone) adds airborne infrared motion capture to it.
+    I'm now finishing an M.S. in Robotics at Georgia Tech's School of Aerospace Engineering, graduating in May 2027. In Prof. Lu Gan's LUNAR Lab I lead the hardware and electronics for a four-drone fleet that flies without GPS, and my [capstone](./capstone) adds airborne infrared motion capture to it. I was also the avionics and autonomy lead for Georgia Tech's drone club team that took first place at the Vertical Flight Society's 2026 Design-Build-Vertical Flight competition.
   intro_us: |
     I'm Lewis Busch-Vogel, a mechanical engineer working on drones and robotics. I started with hobby RC, which turned into building FPV and racing drones, a 360° aerial camera rig, and my own aerial imaging business, BV Aerials, which I ran from 2017 to 2023. I've held an FAA Part 107 commercial drone license since I was 16.
 
