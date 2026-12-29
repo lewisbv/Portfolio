@@ -27,9 +27,9 @@ og_image: fpv-gopro
 </dl></div>
 
 <div class="gallery inset">
-{% include figure.html k="fpv-1" alt="The finished long-range quad with its carbon fiber frame and stripped GoPro." %}
-{% include figure.html k="fpv-2" alt="The long-range quad from another angle, showing the electronics stack and antenna." %}
-{% include figure.html k="fpv-gopro" alt="The stripped-down GoPro Hero 6 board fitted with a custom 3D-printed backplate." caption="The GoPro Hero 6 was stripped down to cut 65% of its weight, with a custom 3D-printed backplate." %}
+{% include figure.html k="fpv-1" alt="The stripped-down GoPro Hero 6 in its custom 3D-printed backplate." caption="The GoPro Hero 6, stripped down to cut 65% of its weight, in its custom 3D-printed backplate." %}
+{% include figure.html k="fpv-2" alt="The long-range quad from above, showing the carbon fiber frame, bi-blade props and antenna." %}
+{% include figure.html k="fpv-gopro" alt="The finished long-range quad on a wooden table, with the stripped GoPro mounted at the front." caption="The finished quad, with the stripped-down GoPro mounted at the front." %}
 </div>
 
 I've been flying drones for 10 years and FPV for 7, and I've built more than 10 quads, from racing drones to long-range cruisers. I earned my FAA Part 107 commercial drone pilot certificate at 16 and ran BV Aerials, my own aerial imaging business, from 2017 to 2023.
@@ -38,7 +38,7 @@ I've been flying drones for 10 years and FPV for 7, and I've built more than 10 
 
 This build started from the Micro Long Range project by FPV pilot Dave_C, whose open-source design is on [Thingiverse](https://www.thingiverse.com/thing:4054381). Using his work as a starting point, I modified the frame to fit my flight electronics and a stripped-down GoPro. I 3D printed the frame first to check tolerances and spacing, then had the final parts CNC milled from carbon fiber sheet.
 
-I designed and 3D printed flexible mounts for the components. The standout part is a custom backplate for a disassembled GoPro Hero 6, designed to line up with the existing screw holes in the metal front plate. Stripping a GoPro removes the battery, waterproof housing and other unneeded electronics, which cuts 65% of its weight while keeping the same video quality.
+I designed and 3D printed flexible mounts for the components. The most useful one is a custom backplate for a disassembled GoPro Hero 6, designed to line up with the existing screw holes in the metal front plate. Stripping a GoPro removes the battery, waterproof housing and other unneeded electronics, which cuts 65% of its weight while keeping the same video quality.
 
 On a 4S 850 mAh LiPo the drone flies for 20 minutes while shooting 4K video, with a range of over {% include u.html ch="2.4 km" us="1.5 miles" %}. I tried a 4S1P 18650 Li-ion pack for more endurance, but it was too heavy. At 247 g all-up it stays under 250 g, below the {% include u.html ch="FAA's Remote ID threshold (the same 250 g line as the EU's C0 class)" us="FAA's Remote ID threshold" %}.
 

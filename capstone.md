@@ -11,14 +11,14 @@ og_image: capstone-hero
 
 <div class="split wide-left" markdown="1">
 <div markdown="1">
-{% include figure.html k="capstone-hero" alt="Four black 7-inch quadcopters with forward-facing depth cameras, flying over an outdoor test field." caption="Four 7-inch quadcopters during an outdoor multi-drone test." %}
+{% include figure.html k="capstone-hero" alt="Four 7-inch quadcopters lined up on the grass at an outdoor test field, each with a pilot holding a radio controller behind it." caption="The four quadcopters at an outdoor multi-drone test, each with its own safety pilot." %}
 </div>
 <div markdown="1">
 ## Overview
 
 In the LUNAR Lab I work on an open-source multi-drone system for decentralized autonomous exploration: four 7-inch quadcopters that localize with onboard visual-inertial odometry, build maps, and coordinate over LoRa and WiFi. I lead the hardware and electronics for the fleet and wrote the software that lets PX4 fly on vision instead of GPS.
 
-My M.S. capstone uses the same fleet for a new job: motion capture that follows the subject. Instead of fixed cameras in a lab, IR cameras on three to four drones track reflective or LED markers, so we can get ground truth for experiments like a Unitree G1 humanoid walking outside the mocap room. In spring 2027 I plan to check the results indoors against a Vicon system. A journal paper on the fleet, co-authored with the lab, is in preparation.
+My M.S. capstone uses the same fleet for a new job: motion capture that follows the subject. Instead of fixed cameras in a lab, IR cameras on three to four drones will track reflective or LED markers, so we can get ground truth for experiments like a Unitree G1 humanoid walking outside the mocap room. In spring 2027 I plan to check the results indoors against a Vicon system. A journal paper on the fleet, co-authored with the lab, is in preparation.
 </div>
 </div>
 
@@ -51,21 +51,21 @@ Each drone carries a Jetson Orin NX, an Intel RealSense D435i, a Cube Orange+ fl
 
 ### Why put the cameras on drones?
 
-Fixed tripods give better accuracy wherever you can set them up, and indoors Vicon is still the reference. Drones make sense when the capture area moves or can't be prepared ahead of time, like a humanoid walking a long outdoor route. The drones follow the subject and reposition to keep markers in view.
+Fixed tripods give better accuracy wherever you can set them up, and indoors Vicon is still the reference. Drones make sense when the capture area moves or can't be prepared ahead of time, like a humanoid walking a long outdoor route. The drones can follow the subject and reposition to keep markers in view.
 
-I chose markers over markerless pose estimation because a marker is a well-defined point that Vicon can track at the same time, so I'll be able to measure my error directly. Earlier aerial mocap work either used two drones with all computation on a desktop PC and reached about 2 cm (Flycon), or was markerless and GPS-based (AirCap). My system uses three to four drones with onboard GPS-free state estimation and reference markers, and exposures will be triggered from the fleet's LoRa beacon so all cameras fire together. The main new piece is planning drone viewpoints using the fleet's own map, so the drones keep good accuracy while avoiding obstacles.
+I chose markers over markerless pose estimation because a marker is a well-defined point that Vicon can track at the same time, so I'll be able to measure my error directly. Earlier aerial mocap work either used two drones with all computation on a desktop PC and reached about 2 cm (Flycon), or was markerless and GPS-based (AirCap). My system will use three to four drones with onboard GPS-free state estimation and reference markers, and exposures will be triggered from the fleet's LoRa beacon so all cameras fire together. The main new piece will be planning drone viewpoints from the fleet's own map, so the drones keep good accuracy while avoiding obstacles.
 
-### Error model: what actually limits accuracy
+### Error model: what limits accuracy
 
-Before building hardware, I wrote a Monte Carlo simulation of multi-drone marker triangulation to find where the error comes from. The answer was clear: drone attitude error dominates. One degree of attitude error yields about 9 cm of marker error, and raw cuVSLAM poses give 3–9 cm overall. Marker detection is not the bottleneck.
+I wrote a Monte Carlo simulation of multi-drone marker triangulation to find where the error comes from. Drone attitude error dominates: one degree of it yields about 9 cm of marker error, and raw drone poses give 3–9 cm overall. Pixel noise in marker detection adds only about 1 mm.
 
-That result shaped the design. The estimator solves for drone poses and marker positions together, and indoors, fixed reference markers on the walls anchor the drone poses. In simulation that brings marker error down to about 2–6 mm, and once poses are re-solved from the wall markers, the error stays flat at about 1.8 mm however bad the drone's attitude estimate is. The same model showed that a 0.1° flex in the camera mount at 4 m causes about 9 mm of error, which will guide where the IR camera mounts on the drone.
+That result shaped the design. The estimator will solve for drone poses and marker positions together, and indoors, fixed reference markers on the walls will anchor the drone poses. In simulation that brings marker error down to about 2–6 mm. With the measured pixel noise, it stays flat at about 1.8 mm across the 0–1.5° of attitude error I tested. The same model showed that a 0.1° flex in the camera mount at 4 m causes about 9 mm of error, which will guide where the IR camera mounts on the drone.
 
 {% include figure.html k="capstone-error-model" class="plain" alt="Bar chart of marker error by source, from under 1 mm for pixel noise to 88 mm for raw drone poses at 1° attitude error, and a line chart where raw-pose error rises from 22 to 125 mm while wall-marker error stays near 2 mm." caption="Simulated marker error by source (left) and vs. drone attitude error (right). Re-solving camera poses from fixed wall markers removes the dependence on drone attitude." %}
 
 ### Bench results
 
-To check the detection side, I built an IR camera bench rig: a 1 MP global-shutter camera, 850 nm LED illumination, and a matching bandpass filter. Over 3,000 frames at 1 m, the marker centroid noise was 0.066 px, or 0.07 mm, down from 0.30 px before I raised the LED power. This was a static test with large dots and no drone vibration, so noise will be higher at longer range and in flight. It also confirms the error model. Drone pose error, not detection, sets the accuracy limit: pixel noise alone gives under 1 mm, while raw drone poses give 3–9 cm.
+To check the detection side, I built an IR camera bench rig: a 1 MP global-shutter camera, 850 nm LED illumination, and a matching bandpass filter. Over 3,000 frames at 1 m, the marker centroid noise was 0.066 px, or 0.07 mm, down from 0.30 px before I raised the LED power. This was a static test with large dots and no drone vibration, so noise will be higher at longer range and in flight. I used these measurements as the pixel noise in the error model above.
 
 <div class="figs-2" markdown="1">
 {% include figure.html k="capstone-bench-rig" alt="Bench test setup: a small global-shutter camera with an IR illuminator, mounted on a tumbler on a desk and aimed across the room." caption="IR bench rig: 1 MP global-shutter camera, 850 nm LED illumination and bandpass filter." %}
@@ -101,6 +101,6 @@ In spring 2027 I plan to measure marker error against Vicon at each step, so the
 
 - Journal paper on the fleet: in preparation
 - [LUNAR Lab, Georgia Tech](https://sites.gatech.edu/lunarlab) · [Prof. Lu Gan](https://sites.gatech.edu/lunarlab/lgan)
-- My code and projects on [GitHub](https://github.com/lewisbv)
+- My other robotics code on [GitHub](https://github.com/lewisbv)
 - [Midpoint review slides (PDF, 13 slides)](./assets/docs/Capstone-Midpoint-Review.pdf)
 </div>

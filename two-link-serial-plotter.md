@@ -22,7 +22,7 @@ The goal of this project was to implement a closed loop controller in order to c
 
 A rigid but lightweight structure to hold the pen and motors was required. Laser cut acrylic was used for low weight and ease of manufacturing. The assembly was mounted on a wood block which was then clamped to the work surface.
 
-The challenge was integrating the software with the hardware. Inverse kinematics were used to calculate the required motor angles given a position, and a proportional-derivative (PD) controller was used to correct the real motor angle from the set angle. Tuning the gains for the controller proved unsuccessful as the final drawings were not accurate.
+The challenge was integrating the software with the hardware. Inverse kinematics were used to calculate the required motor angles given a position, and a proportional-derivative (PD) controller was used to correct the real motor angle from the set angle. I wasn't able to tune the controller gains well enough, so the final drawings were not accurate.
 
 <div class="figs-2" markdown="1">
 {% include figure.html k="plotter-data" alt="Plot of set point versus actual motor angle over time." caption="Set point vs. actual angle data" %}

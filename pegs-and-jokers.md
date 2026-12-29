@@ -2,8 +2,9 @@
 layout: project
 title: Pegs & Jokers
 permalink: /pegs-and-jokers
-subtitle: "An online version of the Pegs & Jokers board game, built with Ryo Shimada: first in Google Sheets, now in Tabletop Simulator, plus a card box with 3D printed inserts."
-lede: "Pegs & Jokers is a popular board game with no online multiplayer presence. This project aimed to create an easy to use online experience using free and accessible tools."
+# When the Tabletop Simulator and card box sections below are filled in, mention them here and put the 3D Printing and CAD tags back in _data/projects.yml.
+subtitle: "An online version of the Pegs & Jokers board game in Google Sheets, built with Ryo Shimada."
+lede: "We wanted an easy way to play Pegs & Jokers online with friends, using free tools."
 gallery:
   - k: personal-3
     alt: The 8 player Pegs & Jokers board in Google Sheets with team scoreboards.
@@ -12,15 +13,15 @@ gallery:
 <div markdown="1">
 ## Background
 
-[Ryo Shimada](https://www.linkedin.com/in/ryobshimada/) and I brainstormed for months until coming up with the idea to use Google Sheets as a platform for Online Pegs & Jokers, as it provides seamless multi-user interaction, in-sheet programming through spreadsheet functions, and deep automation through the JavaScript API.
+[Ryo Shimada](https://www.linkedin.com/in/ryobshimada/) and I brainstormed for months until coming up with the idea to use Google Sheets as a platform for Online Pegs & Jokers, as it provides multi-user interaction, in-sheet programming through spreadsheet functions, and deep automation through the JavaScript API.
 
 After many months of debugging, iterating, and user testing, working versions of the 4, 6 and 8 player variants of the game are functional and ready to play.
 
 ## Challenges
 
-Integrating spreadsheet functions with JavaScript commands proved to be both a technical and communicative challenge as Ryo led the spreadsheet efforts and I led the JavaScript efforts. In order to reduce latency, we decided to let Google Sheets do as many calculations as possible.
+Integrating spreadsheet functions with JavaScript commands was a challenge in both code and communication, as Ryo led the spreadsheet efforts and I led the JavaScript efforts. In order to reduce latency, we decided to let Google Sheets do as many calculations as possible.
 
-This integration meant my automation code had to seamlessly interface with Ryo's outputs, the display interface, and the user input and output stream. In its current form, Pegs & Jokers runs reliably through 250+ turns at its peak of 8 players with minimal latency.
+This integration meant my automation code had to work with Ryo's outputs, the display interface, and the user input and output stream. In its current form, Pegs & Jokers runs reliably through 250+ turns at its peak of 8 players with minimal latency.
 </div>
 <div markdown="1">
 {% include figure.html k="pegs-8-action" alt="An 8 player game of Pegs & Jokers in progress in Google Sheets." caption="8 player Pegs & Jokers in action" %}

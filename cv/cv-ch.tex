@@ -1,4 +1,4 @@
-\documentclass[letterpaper,11pt]{article}
+\documentclass[a4paper,11pt]{article}
 
 \usepackage{latexsym}
 \usepackage[empty]{fullpage}
@@ -37,9 +37,9 @@
 \renewcommand{\footrulewidth}{0pt}
 
 % Adjust margins
-\addtolength{\oddsidemargin}{-0.5in}
-\addtolength{\evensidemargin}{-0.5in}
-\addtolength{\textwidth}{1.0in}
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.6in}
+\addtolength{\textwidth}{1.2in}
 \addtolength{\topmargin}{-.65in}
 \addtolength{\textheight}{1.3in}
 
@@ -126,6 +126,8 @@
 \newcommand{\ask}[1]{\textcolor{red}{[#1]}}
 \usepackage{graphicx}
 
+\hypersetup{pdftitle={Lewis Busch-Vogel - CV},pdfauthor={Lewis Busch-Vogel}}
+
 \begin{document}
 
 %-----------HEADER + PERSONAL DETAILS-----------
@@ -155,7 +157,7 @@
     {\textbf{M.S. in Robotics} (Aerospace Engineering) $|$ GPA 4.00/4.00}{}
   \resumeSubheadingWithCoursework
     {Tufts University, Medford, USA}{09/2019 -- 05/2023}
-    {\textbf{B.S. in Mechanical Engineering}, Minor Computer Science $|$ GPA 3.72/4.00, magna cum laude}{}
+    {\textbf{B.S. in Mechanical Engineering}, Minor in Computer Science $|$ GPA 3.72/4.00}{magna cum laude}
 \resumeSubHeadingListEnd
 
 %-----------EXPERIENCE-----------
@@ -184,7 +186,7 @@
     {Engineering Intern}{06/2022 -- 08/2022}
     {American Robotics (autonomous drone systems)}{Waltham, USA}
     \resumeItemListStart
-      \resumeItem{Built thrust test stands and ran motor and propeller efficiency tests; built Python flight models that informed propulsion selection; released 3D-printed fixes for 10 field-deployed drone base stations}
+      \resumeItem{Built thrust test stands and ran motor and propeller efficiency tests; built Python flight models to guide propulsion choices; released 3D-printed fixes for 10 field-deployed drone base stations}
     \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -199,7 +201,7 @@
     \resumeItemListStart
       \resumeItem{Lead hardware and electronics for four 7-inch autonomous quadcopters; wrote the ROS 2 bridge from cuVSLAM to PX4 EKF2 on Cube Orange+ flight controllers, enabling GPS-free position control}
       \resumeItem{Set up PX4 EKF2 to fly on VIO alone (rangefinder optional), auto-offboard switching and autonomous takeoff/landing, and designed a hot-swap battery loom that keeps the Jetson Orin NX running}
-      \resumeItem{Capstone: developing airborne IR motion capture on the fleet (Vicon validation planned for spring 2027); a Monte Carlo error model showed attitude error dominates (1$^\circ$ $\approx$ 9 cm) and reference markers cut it to 2--6 mm}
+      \resumeItem{Capstone: developing airborne IR motion capture on the fleet (Vicon validation planned for spring 2027); a Monte Carlo simulation showed attitude error dominates (1$^\circ$ $\approx$ 9 cm) and reference markers cut it to 2--6 mm}
       \resumeItem{Built an IR camera bench rig (1 MP global shutter, 850 nm illumination, bandpass filter) and measured 0.066 px (0.07 mm) marker centroid noise at 1 m over 3,000 frames}
       \resumeItem{Co-authoring a journal paper on the fleet with the lab, in preparation}
     \resumeItemListEnd
