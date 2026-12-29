@@ -18,7 +18,7 @@ og_image: capstone-hero
 
 In the LUNAR Lab I work on an open-source multi-drone system for decentralized autonomous exploration: four 7-inch quadcopters that localize with onboard visual-inertial odometry, build maps, and coordinate over LoRa and WiFi. I lead the hardware and electronics for the fleet and wrote the software that lets PX4 fly on vision instead of GPS.
 
-My M.S. capstone uses the same fleet for a new job: motion capture that follows the subject. Instead of fixed cameras in a lab, IR cameras on three to four drones track reflective or LED markers, so we can get ground truth for experiments like a Unitree G1 humanoid walking outside the mocap room. Indoors, every result is checked against a Vicon system. A journal paper on the fleet, co-authored with the lab, is in preparation.
+My M.S. capstone uses the same fleet for a new job: motion capture that follows the subject. Instead of fixed cameras in a lab, IR cameras on three to four drones track reflective or LED markers, so we can get ground truth for experiments like a Unitree G1 humanoid walking outside the mocap room. In spring 2027 I plan to check the results indoors against a Vicon system. A journal paper on the fleet, co-authored with the lab, is in preparation.
 </div>
 </div>
 
@@ -53,7 +53,7 @@ Each drone carries a Jetson Orin NX, an Intel RealSense D435i, a Cube Orange+ fl
 
 Fixed tripods give better accuracy wherever you can set them up, and indoors Vicon is still the reference. Drones make sense when the capture area moves or can't be prepared ahead of time, like a humanoid walking a long outdoor route. The drones follow the subject and reposition to keep markers in view.
 
-I chose markers over markerless pose estimation because a marker is a well-defined point that Vicon can track at the same time, so I can measure my error directly. Earlier aerial mocap work either used two drones with all computation on a desktop PC and reached about 2 cm (Flycon), or was markerless and GPS-based (AirCap). My system uses three to four drones with onboard GPS-free state estimation and reference markers, and exposures will be triggered from the fleet's LoRa beacon so all cameras fire together. The main new piece is planning drone viewpoints using the fleet's own map, so the drones keep good accuracy while avoiding obstacles.
+I chose markers over markerless pose estimation because a marker is a well-defined point that Vicon can track at the same time, so I'll be able to measure my error directly. Earlier aerial mocap work either used two drones with all computation on a desktop PC and reached about 2 cm (Flycon), or was markerless and GPS-based (AirCap). My system uses three to four drones with onboard GPS-free state estimation and reference markers, and exposures will be triggered from the fleet's LoRa beacon so all cameras fire together. The main new piece is planning drone viewpoints using the fleet's own map, so the drones keep good accuracy while avoiding obstacles.
 
 ### Error model: what actually limits accuracy
 
@@ -86,7 +86,7 @@ The estimation pipeline builds up in steps, each a least-squares problem on repr
 2. Joint bundle adjustment of drone poses and markers
 3. Sliding-window factor graph for real-time tracking
 
-At each step I measure marker error against Vicon, so the gain from each step is clear.
+In spring 2027 I plan to measure marker error against Vicon at each step, so the gain from each step is clear.
 
 {% include figure.html k="capstone-roadmap" class="plain" alt="Three boxes in sequence: triangulation (simulated 3–9 cm), joint bundle adjustment (about 2–6 mm), sliding-window graph (to be measured)." caption="The estimation roadmap, with the simulated accuracy of each step. Each step will be measured against Vicon in flight." %}
 
