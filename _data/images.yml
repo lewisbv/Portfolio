@@ -21,6 +21,7 @@ tile-fpv: /assets/img/tiles/fpv.jpg
 tile-hovercraft: /assets/img/tiles/hovercraft.jpg
 tile-battlebot: /assets/img/tiles/battlebot.jpg
 tile-dji360: /assets/img/tiles/dji360.jpg
+tile-lua: /assets/img/tiles/lua-screens.png
 
 # Capstone
 capstone-hero: /assets/img/capstone/capstone-hero.jpg
@@ -44,6 +45,14 @@ fpv-backpack-open: /assets/img/fpv/fpv-backpack-open.png
 fpv-360-a: /assets/img/fpv/fpv-360-a.jpg
 fpv-360-b: /assets/img/fpv/fpv-360-b.jpg
 dji-360-drone: /assets/img/tiles/dji360.jpg
+
+# Lua Radio Screens (captured in the simulator)
+lua-dials: /assets/img/lua-screens/dials.png
+lua-dquad: /assets/img/lua-screens/dquad-arm.gif
+lua-donk: /assets/img/lua-screens/donk.png
+lua-tdonk: /assets/img/lua-screens/tdonk.png
+lua-tquad: /assets/img/lua-screens/tquad.png
+lua-simulator: /assets/img/lua-screens/simulator.png
 
 # Syringe capping
 syringe-1: /assets/img/syringe/syringe-1.jpg
