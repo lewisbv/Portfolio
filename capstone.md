@@ -28,7 +28,7 @@ My M.S. capstone uses the same fleet for a new job: motion capture that follows 
   <div><b>2–6 mm</b><span>simulated marker error with reference markers, down from 3–9 cm with raw drone poses</span></div>
 </div>
 
-{% include figure.html k="capstone-cad" class="plain" alt="Assembled and exploded CAD views of a 7-inch quadcopter with 14 numbered parts: carbon RJX Mark4 frame, 7x4.5 in propellers, 1300KV motors, 35 A speed controllers, 3D-printed computer case, Jetson Orin NX, Cube Orange+ autopilot, LoRa radio, damped camera mount, RealSense D435i, 3D-printed landing gear and battery mount, optional downward rangefinder, and 4S 5200 mAh battery." caption="One of four identical 7-inch quadcopters in the fleet, shown assembled and exploded, carrying a Jetson Orin NX, a Cube Orange+ running PX4, a RealSense D435i and a LoRa radio on custom 3D-printed mounts, with an optional downward rangefinder." %}
+{% include figure.html k="capstone-cad" class="plain" alt="Assembled and exploded CAD views of a 7-inch quadcopter with 14 numbered parts: carbon RJX Mark4 V2 frame, 7x4.5 in propellers, 1300KV motors, 35 A speed controllers, 3D-printed computer case, Jetson Orin NX, Cube Orange+ autopilot, LoRa radio, damped camera mount, RealSense D435i, 3D-printed landing gear and battery mount, optional downward rangefinder, and 4S 5200 mAh battery." caption="One of four identical 7-inch quadcopters in the fleet, shown assembled and exploded, carrying a Jetson Orin NX, a Cube Orange+ running PX4, a RealSense D435i and a LoRa radio on custom 3D-printed mounts, with an optional downward rangefinder." %}
 
 ## The Fleet: My Role
 
