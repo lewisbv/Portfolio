@@ -45,6 +45,14 @@ projects:
     date: 2020-12-01
     skills: [Drones & Flight, CAD, 3D Printing, Fabrication, Electronics]
 
+  - title: Automatic Syringe Capping Machine
+    url: /automatic-syringe-capping-machine
+    tile: tile-syringe
+    type: School
+    when: 2022
+    date: 2022-12
+    skills: [Electronics, Embedded & Arduino, CAD, Fabrication, Manufacturing]
+
   - title: ROS 2 Autonomous Navigation
     url: /ros2-autonomous-navigation
     tile: tile-ros2
@@ -60,14 +68,6 @@ projects:
     when: "2026"
     date: 2026-10
     skills: [Drones & Flight, Electronics, Software]
-
-  - title: Automatic Syringe Capping Machine
-    url: /automatic-syringe-capping-machine
-    tile: tile-syringe
-    type: School
-    when: 2022
-    date: 2022-12
-    skills: [Electronics, Embedded & Arduino, CAD, Fabrication, Manufacturing]
 
   - title: Custom-Built Hot Tub
     url: /custom-built-hot-tub
