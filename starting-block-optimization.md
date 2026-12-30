@@ -29,7 +29,7 @@ Four sprinters from the Tufts women's track team ran starts at 45°, 52.5° and 
 
 <div class="split" markdown="1">
 <div markdown="1">
-I worked on this with [Maddie Albert](https://www.linkedin.com/in/maddiealbert12/), Jonah D’Alessandro, Jaclyn Domenech, Omar El-Zayat, Jeremy Newman, Annika Schaad, and Andrew Skrzypczak.
+I worked on this with [Maddie Albert](https://www.linkedin.com/in/maddiealbert12/), [Jonah D’Alessandro](https://www.linkedin.com/in/jonah-d-alessandro-8061411aa/), [Jaclyn Domenech](https://www.linkedin.com/in/jaclyndomenech/), [Omar El-Zayat](https://www.linkedin.com/in/omar-el-zayat/), [Jeremy Newman](https://www.linkedin.com/in/jeremy-newman-554a481bb/), [Annika Schaad](https://www.linkedin.com/in/annika-schaad/), and [Andrew Skrzypczak](https://www.linkedin.com/in/andrew-skrzypczak-5877741b7/).
 
 Each trial was a 10 m start. We recorded the angle of the sprinter's torso relative to the ground, calibrated from their starting position, and sent the data over WiFi to a laptop running LabVIEW, using code written by Felix Huang. LabVIEW showed the sprinter as a two-link skeleton whose chest angle moved with the data.
 
