@@ -82,6 +82,8 @@ block-1: /assets/img/starting-block/block-1.png
 block-2: /assets/img/starting-block/block-2.jpg
 block-3: /assets/img/starting-block/block-3.jpg
 block-electronics: /assets/img/starting-block/block-electronics.jpg
+block-slides: /assets/img/starting-block/slides-cover.jpg
+block-report: /assets/img/starting-block/report-cover.jpg
 
 # Two link plotter
 plotter-1: /assets/img/plotter/plotter-1.png

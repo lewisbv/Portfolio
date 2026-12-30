@@ -41,6 +41,6 @@ We cleaned up the data and compared the angles with paired t-tests in MATLAB. Th
 </div>
 
 <div class="figs-2">
-<figure class="fig reveal"><div class="embed"><iframe src="https://docs.google.com/presentation/d/1NzbMh6hirk3zhY7or5DtepdGDRhD49I_YCg6IJQ3O2M/embed" title="Final presentation" loading="lazy" style="height:380px"></iframe></div><figcaption>Our final presentation</figcaption></figure>
-<figure class="fig reveal"><div class="embed"><iframe src="https://docs.google.com/document/d/1dEtU8oSa0tU3K9jmpDhLG35qfyb6vkw_UBhzzS1q5TY/preview" title="Full report" loading="lazy" style="height:380px"></iframe></div><figcaption>The full report</figcaption></figure>
+<figure class="fig reveal"><a href="./assets/docs/Starting-Block-Slides.pdf"><img src="{% include src.html k='block-slides' %}" alt="Title slide: The Impact of Starting Block Angle on Acceleration of Sprinters." width="1200" height="675" loading="lazy"></a><figcaption><a href="./assets/docs/Starting-Block-Slides.pdf">Our final presentation (PDF, 19 slides)</a></figcaption></figure>
+<figure class="fig reveal"><a href="./assets/docs/Starting-Block-Report.pdf"><img src="{% include src.html k='block-report' %}" alt="Report cover: Effect of Starting Block Angle on Peak Acceleration of a Sprinter." width="1200" height="675" loading="lazy"></a><figcaption><a href="./assets/docs/Starting-Block-Report.pdf">The full report (PDF, 37 pages)</a></figcaption></figure>
 </div>

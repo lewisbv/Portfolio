@@ -117,7 +117,7 @@
   });
 
   /* click any photo to enlarge */
-  var pics = Array.prototype.slice.call(document.querySelectorAll('.content .fig img, .gallery .fig img, .hero-photo img, .about .photo img'));
+  var pics = Array.prototype.slice.call(document.querySelectorAll('.content .fig img, .gallery .fig img, .hero-photo img, .about .photo img')).filter(function (i) { return !i.closest('a'); });
   if (pics.length) {
     var lb = document.createElement('div');
     lb.className = 'lightbox'; lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-modal', 'true'); lb.setAttribute('aria-label', 'Enlarged photo');
