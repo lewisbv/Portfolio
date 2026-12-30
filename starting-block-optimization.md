@@ -29,7 +29,7 @@ Four sprinters from the Tufts women's track team ran starts at 45°, 52.5° and 
 
 <div class="split" markdown="1">
 <div markdown="1">
-I worked on this with [Maddie Albert](https://www.linkedin.com/in/maddiealbert12/), Jonah D’Alessandro, Jaclyn Domenech, Omar El-Zayat, Jeremy Newman, Annika Schaad, and Andrew Skrzypczak.
+I worked on this with [Maddie Albert](https://www.linkedin.com/in/maddiealbert12/), [Jonah D’Alessandro](https://www.linkedin.com/in/jonah-d-alessandro-8061411aa/), [Jaclyn Domenech](https://www.linkedin.com/in/jaclyndomenech/), [Omar El-Zayat](https://www.linkedin.com/in/omar-el-zayat/), [Jeremy Newman](https://www.linkedin.com/in/jeremy-newman-554a481bb/), [Annika Schaad](https://www.linkedin.com/in/annika-schaad/), and [Andrew Skrzypczak](https://www.linkedin.com/in/andrew-skrzypczak-5877741b7/).
 
 Each trial was a 10 m start. We recorded the angle of the sprinter's torso relative to the ground, calibrated from their starting position, and sent the data over WiFi to a laptop running LabVIEW, using code written by Felix Huang. LabVIEW showed the sprinter as a two-link skeleton whose chest angle moved with the data.
 
@@ -41,6 +41,6 @@ We cleaned up the data and compared the angles with paired t-tests in MATLAB. Th
 </div>
 
 <div class="figs-2">
-<figure class="fig reveal"><div class="embed"><iframe src="https://docs.google.com/presentation/d/1NzbMh6hirk3zhY7or5DtepdGDRhD49I_YCg6IJQ3O2M/embed" title="Final presentation" loading="lazy" style="height:380px"></iframe></div><figcaption>Our final presentation</figcaption></figure>
-<figure class="fig reveal"><div class="embed"><iframe src="https://docs.google.com/document/d/1dEtU8oSa0tU3K9jmpDhLG35qfyb6vkw_UBhzzS1q5TY/preview" title="Full report" loading="lazy" style="height:380px"></iframe></div><figcaption>The full report</figcaption></figure>
+<figure class="fig reveal"><a href="./assets/docs/Starting-Block-Slides.pdf"><img src="{% include src.html k='block-slides' %}" alt="Title slide: The Impact of Starting Block Angle on Acceleration of Sprinters." width="1200" height="675" loading="lazy"></a><figcaption><a href="./assets/docs/Starting-Block-Slides.pdf">Our final presentation (PDF, 19 slides)</a></figcaption></figure>
+<figure class="fig reveal"><a href="./assets/docs/Starting-Block-Report.pdf"><img src="{% include src.html k='block-report' %}" alt="Report cover: Effect of Starting Block Angle on Peak Acceleration of a Sprinter." width="1200" height="675" loading="lazy"></a><figcaption><a href="./assets/docs/Starting-Block-Report.pdf">The full report (PDF, 37 pages)</a></figcaption></figure>
 </div>
