@@ -73,8 +73,8 @@ projects:
     url: /custom-built-hot-tub
     tile: tile-hottub
     type: Personal
-    when: "2023"
-    date: 2023-03
+    when: "2022"
+    date: 2022-07
     skills: [Fabrication, Testing & Data]
 
   - title: DJI 360° Modification
